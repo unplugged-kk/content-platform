@@ -1,0 +1,70 @@
+{
+  "schema": "reel-factory-skills-manifest/1",
+  "governance_note": "Local production skills for Reel Factory. Externally discovered third-party skills remain governed by Creative Engineering Hub (CEH).",
+  "skills": [
+    {
+      "name": "reel-research",
+      "version": "1.0.0",
+      "description": "Gather grounded research sources for a short-form video idea, separating observed facts from assumptions.",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/reel-research/SKILL.md"
+    },
+    {
+      "name": "hook-generation",
+      "version": "1.0.0",
+      "description": "Generate multi-pattern opening hooks with editorial weakness diagnostics (never virality claims).",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/hook-generation/SKILL.md"
+    },
+    {
+      "name": "reel-scriptwriting",
+      "version": "1.0.0",
+      "description": "Draft structured vertical scripts with timed beats (~2.5 wps), on-screen text, narration, and CTA.",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/reel-scriptwriting/SKILL.md"
+    },
+    {
+      "name": "caption-linting",
+      "version": "1.0.0",
+      "description": "Write and lint social captions including 125-character feed fold preview and cliché detection.",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/caption-linting/SKILL.md"
+    },
+    {
+      "name": "reel-rendering",
+      "version": "1.0.0",
+      "description": "Orchestrate renderer-neutral 9:16 vertical MP4 production via FFmpeg or Video Factory HyperFrames.",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/reel-rendering/SKILL.md"
+    },
+    {
+      "name": "reel-quality-review",
+      "version": "1.0.0",
+      "description": "Run independent technical, visual, audio, editorial, and licence quality gates before human approval.",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/reel-quality-review/SKILL.md"
+    },
+    {
+      "name": "instagram-publishing",
+      "version": "1.0.0",
+      "description": "Validate media, enforce immutable version-bound human approval, and publish via authorized Instagram Graph API.",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/instagram-publishing/SKILL.md"
+    },
+    {
+      "name": "content-performance-analysis",
+      "version": "1.0.0",
+      "description": "Compare observed post-publication metrics against account baselines and propose controlled experiments.",
+      "compatibility": ["claude-code", "codex", "cursor", "pi"],
+      "licence": "ORIGINAL",
+      "path": "skills/content-performance-analysis/SKILL.md"
+    }
+  ]
+}
