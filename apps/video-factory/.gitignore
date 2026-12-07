@@ -1,0 +1,51 @@
+workspace/
+vendor/
+building/
+queue/
+work/
+done/
+failed/
+output/
+state/
+thumbs/
+reference/stale-july-2025-artifacts/
+.DS_Store
+.commandcode/
+.pytest_cache/
+.code-review-graph/
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+test-results/
+playwright-report/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# per-agent skill mirrors: generated from .claude/skills and .cursor/commands, never the source of truth.
+.agents/
+
+# local agent/session state
+*.ses
+
+# pinned third-party skills: reproducible from config/upstream-skills.lock.json (scripts/upstream_skills.py sync)
+.claude/skills/hyperframes-*/
+.claude/skills/_upstream/
+
+# per-machine Claude Code permissions (not shared)
+.claude/settings.local.json
+
+# generated media and the external storage roots never belong in Git (see docs/STORAGE.md)
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+VideoFactory-Workspace/
+Video-Publishing/
+
+# W0 hermetic fixtures: the wavs are golden test inputs, not generated media
+!tests/fixtures/baseline/audio/*.wav
