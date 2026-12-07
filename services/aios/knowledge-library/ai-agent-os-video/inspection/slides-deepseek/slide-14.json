@@ -1,0 +1,63 @@
+{
+  "slide_number": "14 / 35",
+  "section": "14 / PART 06 \u00b7 THE BRAIN",
+  "heading": "One brain for every AI.",
+  "subheading": "All about you, your memories and your skills. In one place.",
+  "lines": [
+    "PART",
+    "06",
+    "REAL SCREEN FROM THE APP",
+    "Brain",
+    "Your notes and skills, the context every agent works from.",
+    "From GitHub",
+    "7 notes, 9 links, changed 4 hours ago",
+    "Connected to example.test/brain",
+    "main \u2192 5 commits   1 new commit on GitHub",
+    "Sync",
+    "Change repo",
+    "RT  Riley Tanaka  Add this week in review",
+    "e5c7a23  25 minutes ago",
+    "Vault",
+    "example.test/brain  main",
+    "Top of the vault  1",
+    "Start here",
+    "Context  2",
+    "About me",
+    "Offer",
+    "Memory  1",
+    "Preferences",
+    "Agents  1",
+    "Agent notes",
+    "Start here",
+    "Start here.md",
+    "Edit",
+    "type: guide   tags: brain",
+    "Start here",
+    "This is your brain: plain Markdown notes that give your agents and tools their context.",
+    "About me and Offer say who you are and what you sell.",
+    "Preferences holds what your agents should remember about how you like things done.",
+    "Agent notes is where you keep notes for each agent.",
+    "Run log is where you keep what a run found or made.",
+    "Link notes with double square brackets. The vault opens as is in Obsidian.",
+    "Linked from"
+  ],
+  "cards": [
+    {
+      "name": "The Brain",
+      "role": "Your central nervous system."
+    },
+    {
+      "name": "Notes and memories",
+      "role": "About you and your work."
+    },
+    {
+      "name": "Synced to GitHub",
+      "role": "Push and pull."
+    }
+  ],
+  "footer": "",
+  "confidence": "medium",
+  "frame": "frames/frame_000956.jpg",
+  "timestamp": "07:57.5",
+  "ocr_number_line": "14 / 35"
+}

@@ -1,0 +1,153 @@
+{
+  "batch": "batch-205",
+  "frames": [
+    {
+      "frame": "frame_001626.jpg",
+      "timestamp": "13:32.5",
+      "screen_type": "browser",
+      "app_guess": "Skool",
+      "ui_strings": [
+        "AI Systems Society",
+        "Search",
+        "Community",
+        "Classroom",
+        "Calendar",
+        "Members",
+        "Map",
+        "Leaderboards",
+        "About",
+        "View as member",
+        "4.9 \u00b7 12 reviews",
+        "AUTOMATE WITH AI",
+        "Usually $67/mo. Today $39/mo.",
+        "505 Members",
+        "Powered by skool"
+      ],
+      "prompts_visible": "",
+      "description": "A browser shows the Skool About page for the AI Systems Society community, with a large AUTOMATE WITH AI thumbnail image in the center. A right-hand card repeats the community name, pricing text and member counts, and a small webcam video of a man is overlaid bottom left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001645.jpg",
+      "timestamp": "13:42.0",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "18 / PART 10 \u00b7 100-DAY CHALLENGE",
+        "The 100-Day Challenge.",
+        "THE VISUALIZER",
+        "THE DAILY TRACKER",
+        "100-Day First-Client Challenge",
+        "Day 60 of 100",
+        "100-day tracker",
+        "Outreach every day for 100 days. How we teach you to sign your first client.",
+        "18 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "A dark presentation slide titled The 100-Day Challenge shows two app screenshots labeled The Visualizer and The Daily Tracker. A caption banner reads that outreach happens every day for 100 days, and a small webcam video of a man sits bottom left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001659.jpg",
+      "timestamp": "13:49.0",
+      "screen_type": "app-ui",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "AI Agent OS",
+        "192.168.1.33:3230/challenge",
+        "100-Day First-Client Challenge",
+        "Day 24 of 100",
+        "76 days to go, ends 12 Feb.",
+        "Going after: Bookkeeping firms",
+        "Streak",
+        "0 days",
+        "Best streak",
+        "10 days",
+        "Today so far",
+        "Your 100 days",
+        "Sent so far",
+        "3,041",
+        "Nothing logged yet today. The minimum is 100. LinkedIn has answered best so far, so start there."
+      ],
+      "prompts_visible": "",
+      "description": "A local web app for AI Agent OS shows a 100-Day First-Client Challenge dashboard on day 24, with a 100-square day grid, streak counters and outreach totals. The sidebar lists items such as Hub, Mission control, Agents, Tools, Runs and 100-Day Challenge, and a webcam video of a man is overlaid bottom left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001699.jpg",
+      "timestamp": "14:09.0",
+      "screen_type": "app-ui",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "100-Day First-Client Challenge",
+        "Day 24 of 100",
+        "76 days to go, ends 12 Feb.",
+        "Today so far",
+        "Nothing logged yet today.",
+        "Last 7 days: 814 sent. 5 of 7 days done.",
+        "Your 100 days",
+        "Sent so far",
+        "3,041",
+        "Replies",
+        "140",
+        "Days at the minimum",
+        "20 of 24",
+        "Log today",
+        "Day 24, Sat 28 Nov"
+      ],
+      "prompts_visible": "",
+      "description": "The same AI Agent OS challenge dashboard is shown slightly further along, with the day grid and summary stats for sent messages, replies and days at the minimum. The cursor is near the Log today panel at the bottom of the page.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001717.jpg",
+      "timestamp": "14:18.0",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "19 / PART 11 \u00b7 DIGITAL PRODUCT SUITE",
+        "PART",
+        "11",
+        "Build a product, sell it.",
+        "Inspired by Iman Gadzhi. Idea to launch, step by step.",
+        "REAL SCREEN FROM THE APP",
+        "Ready to sell: Strong on Small Plates",
+        "Build it",
+        "Seven steps to a product.",
+        "Find buyers",
+        "Then send.",
+        "Launch it",
+        "Ready to sell.",
+        "19 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "A dark slide for Part 11, Digital Product Suite, is titled Build a product, sell it. and shows an app screenshot beside three cards for Build it, Find buyers and Launch it, with a webcam video of a man bottom left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001757.jpg",
+      "timestamp": "14:38.0",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "19 / PART 11 \u00b7 DIGITAL PRODUCT SUITE",
+        "PART",
+        "11",
+        "Build a product, sell it.",
+        "Inspired by Iman Gadzhi. Idea to launch, step by step.",
+        "REAL SCREEN FROM THE APP",
+        "Ready to sell: Strong on Small Plates",
+        "Build it",
+        "Find buyers",
+        "Launch it",
+        "Your price",
+        "19 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "The same Part 11 slide remains on screen with the app screenshot in the center and the three step cards on the right. The speaker in the bottom-left webcam inset has changed posture slightly compared with the previous frame.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 5087
+}

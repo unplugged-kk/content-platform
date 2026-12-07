@@ -1,0 +1,59 @@
+{
+  "slide_number": "9 / 35",
+  "section": "09 / PART 04 \u00b7 AGENTS",
+  "heading": "Agents, not just AI.",
+  "subheading": "Make an agent for any job. Agents can start their own helpers.",
+  "lines": [
+    "PART",
+    "04",
+    "REAL SCREEN FROM THE APP",
+    "Agents",
+    "Your own agents, in one place. Give each a name, a persona, a task and the tools it may use.",
+    "The router picks the model.",
+    "See them at work",
+    "+ New agent",
+    "No agents yet",
+    "Every agent plugs into the engines you have. Sub agents go to the engine that fits each part.",
+    "Grok Bot",
+    "Workspace",
+    "Runs 0 agents",
+    "Claude",
+    "Workspace",
+    "Model picked per run",
+    "Gemini",
+    "Workspace",
+    "Model picked per run",
+    "xAI API",
+    "Workspace",
+    "Model picked per run",
+    "Start from one of these",
+    "Adds your own copy. Change anything after.",
+    "Lead Scout",
+    "Finds leads every morning and sorts them. Runs on Grok Bot.",
+    "+ Add",
+    "Offer Writer",
+    "Writes cold emails and follows up in your voice. Runs on Local agent.",
+    "+ Add",
+    "Research Analyst",
+    "System Builder"
+  ],
+  "cards": [
+    {
+      "name": "Starter agents",
+      "role": "Lead Scout, Offer Writer and more."
+    },
+    {
+      "name": "Sub agents",
+      "role": "Spin up as many as needed."
+    },
+    {
+      "name": "A small team",
+      "role": "Runs it all."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_000592.jpg",
+  "timestamp": "04:55.5",
+  "ocr_number_line": "9 / 35"
+}

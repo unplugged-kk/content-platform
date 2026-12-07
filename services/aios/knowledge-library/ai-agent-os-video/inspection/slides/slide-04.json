@@ -1,0 +1,48 @@
+{
+  "slide_number": "4 / 35",
+  "section": "04 / PART 01 \u00b7 THE PROBLEM",
+  "heading": "Too many AI accounts.",
+  "subheading": "",
+  "lines": [
+    "No tool put them in one place. So I built one."
+  ],
+  "cards": [
+    {
+      "name": "Grok Bot",
+      "role": "ACCOUNT 1"
+    },
+    {
+      "name": "Grok Bot",
+      "role": "ACCOUNT 2"
+    },
+    {
+      "name": "Claude",
+      "role": "ACCOUNT 1"
+    },
+    {
+      "name": "Claude",
+      "role": "ACCOUNT 2"
+    },
+    {
+      "name": "Gemini",
+      "role": "ACCOUNT"
+    },
+    {
+      "name": "Codex",
+      "role": "ACCOUNT"
+    },
+    {
+      "name": "Meta Muse",
+      "role": "ACCOUNT"
+    },
+    {
+      "name": "7 tabs",
+      "role": "ALL DAY LONG"
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_000247.jpg",
+  "timestamp": "02:03.0",
+  "ocr_number_line": "4 / 35"
+}

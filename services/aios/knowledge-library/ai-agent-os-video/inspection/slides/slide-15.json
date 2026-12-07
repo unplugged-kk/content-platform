@@ -1,0 +1,51 @@
+{
+  "slide_number": "15 / 35",
+  "section": "15 / PART 07 \u00b7 TOOLS INSIDE",
+  "heading": "My tools, inside.",
+  "subheading": "No more tabs and windows. Run each tool on the AI that does it best.",
+  "lines": [
+    "PART",
+    "07",
+    "REAL SCREEN FROM THE APP",
+    "Tools",
+    "Ten tools that are built in and ready to use. Answer a short form, get a finished draft, and keep it in your library.",
+    "Running on your 3 engines",
+    "Each tool goes to the engine that fits it best, out of the ones you have plugged in. You can pick another on any run.",
+    "Offer Builder No. 1",
+    "Turns a niche and a service into a clear offer one pager you can sell this week.",
+    "Runs on Claude",
+    "Cold Email Writer No. 2",
+    "Writes a short three step cold email sequence with subject lines and personalization slots.",
+    "Runs on Claude",
+    "ICP Research No. 3",
+    "Builds your ideal customer profile: who to go after, what hurts, and what makes them buy now.",
+    "Runs on Gemini",
+    "Goal Math No. 4",
+    "Works backward from the income you want to the number of emails to send each day.",
+    "Runs on Agent",
+    "Your saved results",
+    "Only you can see them.",
+    "Nothing saved yet",
+    "Run any tool and the result lands here, ready to open, copy and download.",
+    "Start with Offer Builder \u2192"
+  ],
+  "cards": [
+    {
+      "name": "All in one place",
+      "role": "Not ten tabs."
+    },
+    {
+      "name": "Pick the engine",
+      "role": "Some tools work best in one AI."
+    },
+    {
+      "name": "Results saved",
+      "role": "Ready when you are."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_001119.jpg",
+  "timestamp": "09:19.0",
+  "ocr_number_line": "15 / 35"
+}

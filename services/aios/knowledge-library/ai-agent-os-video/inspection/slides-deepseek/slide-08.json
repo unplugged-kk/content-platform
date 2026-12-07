@@ -1,0 +1,62 @@
+{
+  "slide_number": "8 / 35",
+  "section": "08 / PART 03 \u00b7 ONE KEY VAULT",
+  "heading": "Paste a key once.",
+  "subheading": "",
+  "lines": [
+    "1",
+    "2",
+    "3",
+    "Paste it once",
+    "In Connections.",
+    "Sealed",
+    "Locked to you.",
+    "Shared behind the scenes",
+    "Every engine, every tool.",
+    "Apify",
+    "Instantly",
+    "Whop",
+    "AI Ark",
+    "Lovable",
+    "Before: the same key pasted into five AIs."
+  ],
+  "cards": [
+    {
+      "name": "1 - Paste it once",
+      "role": "In Connections."
+    },
+    {
+      "name": "2 - Sealed",
+      "role": "Locked to you."
+    },
+    {
+      "name": "3 - Shared behind the scenes",
+      "role": "Every engine, every tool."
+    },
+    {
+      "name": "Apify",
+      "role": ""
+    },
+    {
+      "name": "Instantly",
+      "role": ""
+    },
+    {
+      "name": "Whop",
+      "role": ""
+    },
+    {
+      "name": "AI Ark",
+      "role": ""
+    },
+    {
+      "name": "Lovable",
+      "role": ""
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_000570.jpg",
+  "timestamp": "04:44.5",
+  "ocr_number_line": "8 / 35"
+}

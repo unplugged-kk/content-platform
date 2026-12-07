@@ -1,0 +1,151 @@
+{
+  "batch": "batch-067",
+  "frames": [
+    {
+      "frame": "frame_000538.jpg",
+      "timestamp": "04:28.5",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Connections, AI Agent OS",
+        "192.168.1.33:3230/connections",
+        "AI Agent OS",
+        "AI Systems Society",
+        "Connections",
+        "Nano Banana Demo The Gemini image model. Makes and edits pictures. Uses your Gemini key.",
+        "AI Ark Not connected Finds checked emails for the people you picked.",
+        "Spaceship Not connected Domains for your sending inboxes.",
+        "ScaledMail Not connected Inboxes for your outreach.",
+        "Higgsfield Not connected AI photos and video.",
+        "Clay Not connected Find and enrich leads.",
+        "Lovable Not connected Turn the pages your tools write into live sites. No key needed.",
+        "Code and notes Where your memory and your code live.",
+        "Brain Connected 7 notes and 0 skills. Every run reads from here.",
+        "0 of 4 plugged in, 4 demo"
+      ],
+      "prompts_visible": "",
+      "description": "A browser window shows the AI Agent OS Connections page listing connectors such as Nano Banana, AI Ark, Spaceship, ScaledMail, Higgsfield, Clay and Lovable with Connect or Manage buttons. A small webcam video of a man in a white tank top and dark cap is inset at the bottom left over a purple gradient background.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000539.jpg",
+      "timestamp": "04:29.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Connections, AI Agent OS",
+        "192.168.1.33:3230/connections",
+        "Digital Product Suite",
+        "Higgsfield Not connected",
+        "Connect",
+        "Clay Not connected Find and enrich leads.",
+        "Lovable Not connected Turn the pages your tools write into live sites. No key needed.",
+        "Code and notes",
+        "Brain Connected 7 notes and 0 skills. Every run reads from here.",
+        "0 of 4 plugged in, 4 demo"
+      ],
+      "prompts_visible": "",
+      "description": "The same Connections page, now with the URL bar text selected and the mouse cursor hovering the Connect button on the Higgsfield row. The talking-head inset remains at bottom left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000541.jpg",
+      "timestamp": "04:30.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Suite keys, AI Agent OS",
+        "192.168.1.33:3230/suite/keys",
+        "Digital Product Suite > Keys and limits",
+        "Keys and limits",
+        "Suite",
+        "Your keys",
+        "3 of 7 ready. Add only the ones your next step asks for.",
+        "Apify Demo, calls nothing real Reads public pages for research and leads. Each run stops at one and a half times its estimate.",
+        "AI Ark Not connected Get AI Ark Add key",
+        "Spaceship Not connected Get Spaceship Add key",
+        "ScaledMail Not connected Get ScaledMail Add key",
+        "Instantly Demo, calls nothing real Email sending and warmup.",
+        "Spend cap $0.00 counted this session of $10",
+        "How your keys are kept"
+      ],
+      "prompts_visible": "",
+      "description": "The Keys and limits page of the Digital Product Suite is shown, with a list of tool key rows, a spend cap card showing $0.00 of $10 with preset buttons, and a How your keys are kept panel. The presenter appears in the bottom-left inset.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000547.jpg",
+      "timestamp": "04:33.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Digital Product Suite > Keys and limits",
+        "Higgsfield Not connected",
+        "Cancel",
+        "Higgsfield key",
+        "Paste your own key",
+        "Check and save",
+        "Find it in: Higgsfield console, API keys. Paste the key ID and the secret with a colon between them. The Get Higgsfield link is a partner link.",
+        "Test",
+        "Replace",
+        "Remove",
+        "Start over",
+        "Wipes your Demo progress. Keys are kept.",
+        "Wipe my Demo progress",
+        "How your keys are kept"
+      ],
+      "prompts_visible": "",
+      "description": "The page is scrolled down so the Higgsfield row expands into an inline key entry form with a Paste your own key field, Check and save button and Cancel, plus a Start over card. The talking-head inset stays at bottom left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000548.jpg",
+      "timestamp": "04:33.5",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Digital Product Suite > Keys and limits",
+        "Higgsfield Not connected",
+        "Higgsfield key",
+        "Paste your own key",
+        "Check and save",
+        "Cancel",
+        "Get Higgsfield",
+        "Find it in: Higgsfield console, API keys. Paste the key ID and the secret with a colon between them. The Get Higgsfield link is a partner link.",
+        "Start over",
+        "Wipes your Demo progress. Keys are kept.",
+        "Wipe my Demo progress",
+        "How your keys are kept"
+      ],
+      "prompts_visible": "",
+      "description": "Nearly identical view with the cursor resting inside the Paste your own key input field on the Higgsfield row. The presenter inset is unchanged.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000553.jpg",
+      "timestamp": "04:36.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Suite keys, AI Agent OS",
+        "Digital Product Suite > Keys and limits",
+        "Higgsfield Key works Demo",
+        "Test",
+        "Replace",
+        "Remove",
+        "Higgsfield is plugged in for the demo. Nothing is sent to Higgsfield.",
+        "Approvals",
+        "How your keys are kept",
+        "Start over",
+        "Wipe my Demo progress",
+        "Spend cap $0.00 counted this session of $10",
+        "Digital Product Suite"
+      ],
+      "prompts_visible": "",
+      "description": "The Higgsfield row now shows a green Key works Demo badge with Test, Replace and Remove buttons and a confirmation message that it is plugged in for the demo. The Approvals counter in the sidebar reads 5 and the presenter inset remains bottom left.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 5356
+}

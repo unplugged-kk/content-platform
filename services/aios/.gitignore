@@ -1,0 +1,20 @@
+# Downloaded media and derived frame data stay on disk, not in git: they are large and regenerable.
+knowledge-library/*/source/
+knowledge-library/*/frames/
+knowledge-library/*/frame-contact-sheets/
+knowledge-library/*/ocr/
+knowledge-library/*/ocr-all.jsonl
+*.mp4
+*.json3
+
+# Local tooling artefacts
+knowledge-library/*/tools/ocr
+.DS_Store
+
+# Tool caches and bulky intermediate derivations (regenerable by tools/)
+/graft/
+knowledge-library/*/frame-states.json
+knowledge-library/*/ocr-keyframes.json
+
+# built binary
+bin/

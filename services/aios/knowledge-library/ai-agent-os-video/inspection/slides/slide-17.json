@@ -1,0 +1,30 @@
+{
+  "slide_number": "17 / 35",
+  "section": "17 / PART 09 \u00b7 SUBSCRIPTIONS",
+  "heading": "What am I spending?",
+  "subheading": "Every subscription in one tab, and the total each month.",
+  "lines": [
+    "PART",
+    "09",
+    "REAL SCREEN, SAMPLE DATA"
+  ],
+  "cards": [
+    {
+      "name": "Every subscription",
+      "role": "In one list."
+    },
+    {
+      "name": "Monthly total",
+      "role": "And the yearly cost."
+    },
+    {
+      "name": "Renew dates",
+      "role": "No surprise bills."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_001260.jpg",
+  "timestamp": "10:29.5",
+  "ocr_number_line": "17 / 35"
+}

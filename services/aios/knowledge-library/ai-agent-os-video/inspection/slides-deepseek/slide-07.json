@@ -1,0 +1,49 @@
+{
+  "slide_number": "7 / 35",
+  "section": "07 / PART 03 \u00b7 ONE KEY VAULT",
+  "heading": "One vault. Every key.",
+  "subheading": "Connect your apps once. Every AI uses the tools you pay for.",
+  "lines": [
+    "PART",
+    "03",
+    "REAL SCREEN FROM THE APP",
+    "Connections",
+    "Every model, agent and app you use, in one place. Connect what is missing and fix what needs attention.",
+    "25 of 36 connected",
+    "Nothing needs attention. 25 are connected yet. Demo connections are shown plugged in and nothing real is called.",
+    "See them at work in Mission control \u2192",
+    "All 36",
+    "Connected 25",
+    "Needs attention 0",
+    "Not connected 11",
+    "Lovable",
+    "Services",
+    "The apps your agents reach out to.",
+    "1 of 3 connected",
+    "Lovable",
+    "Connected",
+    "Builds the pages your tools write into live sites, in your own Lovable account.",
+    "Checked just now",
+    "No tasks in the last day",
+    "Manage"
+  ],
+  "cards": [
+    {
+      "name": "Connect apps",
+      "role": "Apify, Instantly and more."
+    },
+    {
+      "name": "Keys in one place",
+      "role": "Not in five AIs."
+    },
+    {
+      "name": "Keys stay hidden",
+      "role": "Only the last 4 show."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_000440.jpg",
+  "timestamp": "03:39.5",
+  "ocr_number_line": "7 / 35"
+}

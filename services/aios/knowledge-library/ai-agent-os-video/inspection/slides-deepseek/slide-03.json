@@ -1,0 +1,42 @@
+{
+  "slide_number": "3 / 35",
+  "section": "03 / THE PLAN",
+  "heading": "The plan.",
+  "subheading": "",
+  "lines": [],
+  "cards": [
+    {
+      "name": "The foundation",
+      "role": "Open source tools it is built on."
+    },
+    {
+      "name": "Plug in every AI",
+      "role": "And route each job right."
+    },
+    {
+      "name": "A memory bank brain",
+      "role": "So it never runs out of context."
+    },
+    {
+      "name": "Tools inside",
+      "role": "All my tools in one app."
+    },
+    {
+      "name": "Systems to make money",
+      "role": "Product Suite, Thumbnail Studio, skills, the tracker."
+    },
+    {
+      "name": "Security",
+      "role": "Every lock I put on it."
+    },
+    {
+      "name": "Build the same thing",
+      "role": "The prompt, for your business."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_000216.jpg",
+  "timestamp": "01:47.5",
+  "ocr_number_line": "3 / 35"
+}

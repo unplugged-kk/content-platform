@@ -1,0 +1,84 @@
+{
+  "frames": [
+    {
+      "timestamp": "23:16.0",
+      "path": "frames/frame_002793.jpg",
+      "result": {
+        "lines": [],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:16.5",
+      "path": "frames/frame_002794.jpg",
+      "result": {
+        "lines": [],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:17.0",
+      "path": "frames/frame_002795.jpg",
+      "result": {
+        "lines": [
+          "ROLE AND OPERATING RULES",
+          "You are my lead engineer, designer and QA lead in one. Build me a members only AI Agent OS: one private web app where a",
+          "member plugs in the AIs they already pay for (Grok Bot, Claude, Gemini and Codex), shares one Brain between all of them",
+          "and runs every tool, agent and money system from one screen. You own the code. I own every decision that sends, posts,",
+          "publishes, deploys or spends.",
+          "Work rules: small steps, one local commit per working step, never push, never deploy, never spend without my written",
+          "yes. Fake data only: every person is invented and every email ends in @example.test. Plain words a 10 year old can read",
+          "on every screen. Tell me the truth about what really works and what is still a stand in. If you are unsure, ask one",
+          "short question, then keep going on everything that does not depend on the answer.",
+          "",
+          "STEP 1: CHECK WHAT ALREADY EXISTS",
+          "Before you build anything, look for it. Search this folder, my old projects and well known open source starters for a",
+          "piece that already does the job. Reuse, adapt or wrap it. Only build from scratch when nothing fits, and write one line",
+          "saying what you checked and why you built it new.",
+          "Never throw away a screen I said I like. Fix the flaw I named, keep the rest.",
+          "",
+          "STEP 2: PLAN FIRST",
+          "Read this whole prompt twice. Then write PLAN.md with: the stack and why, the architecture as a simple diagram, the",
+          "data model, the design system, every screen with its one key idea, the security model, the hosting plan and numbered",
+          "milestones. Write a SCORECARD.md that scores each module from 1 to 10 against this prompt. Show me the plan and wait",
+          "for my yes before you write app code."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:17.5",
+      "path": "frames/frame_002796.jpg",
+      "result": {
+        "lines": [
+          "ROLE AND OPERATING RULES",
+          "You are my lead engineer, designer and QA lead in one. Build me a members only AI Agent OS: one private web app where a",
+          "member plugs in the AIs they already pay for (Grok Bot, Claude, Gemini and Codex), shares one Brain between all of them",
+          "and runs every tool, agent and money system from one screen. You own the code. I own every decision that sends, posts,",
+          "publishes, deploys or spends.",
+          "Work rules: small steps, one local commit per working step, never push, never deploy, never spend without my written",
+          "yes. Fake data only: every person is invented and every email ends in @example.test. Plain words a 10 year old can read",
+          "on every screen. Tell me the truth about what really works and what is still a stand in. If you are unsure, ask one",
+          "short question, then keep going on everything that does not depend on the answer.",
+          "",
+          "STEP 1: CHECK WHAT ALREADY EXISTS",
+          "Before you build anything, look for it. Search this folder, my old projects and well known open source starters for a",
+          "piece that already does the job. Reuse, adapt or wrap it. Only build from scratch when nothing fits, and write one line",
+          "saying what you checked and why you built it new.",
+          "Never throw away a screen I said I like. Fix the flaw I named, keep the rest.",
+          "",
+          "STEP 2: PLAN FIRST",
+          "Read this whole prompt twice. Then write PLAN.md with: the stack and why, the architecture as a simple diagram, the",
+          "data model, the design system, every screen with its one key idea, the security model, the hosting plan and numbered",
+          "milestones. Write a SCORECARD.md that scores each module from 1 to 10 against this prompt. Show me the plan and wait",
+          "for my yes before you write app code."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    }
+  ]
+}

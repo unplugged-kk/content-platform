@@ -1,0 +1,40 @@
+{
+  "frames": [
+    {
+      "timestamp": "23:14.0",
+      "path": "frames/frame_002789.jpg",
+      "result": {
+        "lines": [],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:14.5",
+      "path": "frames/frame_002790.jpg",
+      "result": {
+        "lines": [],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:15.0",
+      "path": "frames/frame_002791.jpg",
+      "result": {
+        "lines": [],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:15.5",
+      "path": "frames/frame_002792.jpg",
+      "result": {
+        "lines": [],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slide_number": "13 / 35",
+  "section": "13 / PART 06 \u00b7 THE BRAIN",
+  "heading": "AIs don't share notes.",
+  "subheading": "",
+  "lines": [
+    "Never repeat yourself. Tell it once, every AI knows."
+  ],
+  "cards": [
+    {
+      "name": "1 - The problem",
+      "role": "Each AI starts from zero."
+    },
+    {
+      "name": "2 - My first fix",
+      "role": "A fleet brain on GitHub for 2 Grok Bots."
+    },
+    {
+      "name": "3 - Push and pull",
+      "role": "Both bots stay in sync."
+    },
+    {
+      "name": "4 - Now: one brain",
+      "role": "Every AI reads it."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_000909.jpg",
+  "timestamp": "07:34.0",
+  "ocr_number_line": "13 / 35"
+}

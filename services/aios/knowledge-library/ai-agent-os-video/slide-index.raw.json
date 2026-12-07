@@ -1,0 +1,428 @@
+{
+  "1": {
+    "count": 39,
+    "frame": "frames/frame_000152.jpg",
+    "timestamp": "01:15.5",
+    "lines": 7,
+    "number_line": "1 / 35",
+    "title_candidates": [
+      "01 / AI AGENT OS",
+      "I built the ultimate Al agent",
+      "operating system.",
+      "All of your Al agents",
+      "in one place."
+    ]
+  },
+  "3": {
+    "count": 59,
+    "frame": "frames/frame_000216.jpg",
+    "timestamp": "01:47.5",
+    "lines": 34,
+    "number_line": "3 / 35",
+    "title_candidates": [
+      "03 / THE PLAN",
+      "Plug in every Al",
+      "The foundation",
+      "All my tools in one app.",
+      "Open source tools it is",
+      "And route each job right."
+    ]
+  },
+  "4": {
+    "count": 56,
+    "frame": "frames/frame_000247.jpg",
+    "timestamp": "02:03.0",
+    "lines": 21,
+    "number_line": "4 / 35",
+    "title_candidates": [
+      "04 / PART 01 \u2022",
+      "Too many Al accounts.",
+      "\u00ae No tool put them in one place. So I built one."
+    ]
+  },
+  "5": {
+    "count": 22,
+    "frame": "frames/frame_000428.jpg",
+    "timestamp": "03:33.5",
+    "lines": 54,
+    "number_line": "5 / 35",
+    "title_candidates": [
+      "One box. Every Al.",
+      "Plug in Grok Bot, Claude, Gemini and Codex. Ask once.",
+      "\u2022REAL SCREEN FROM THE APP",
+      "\u2022 4 drafts wait for you",
+      "Open the library \u2192",
+      "\u2022 Mission control"
+    ]
+  },
+  "6": {
+    "count": 1,
+    "frame": "frames/frame_000432.jpg",
+    "timestamp": "03:35.5",
+    "lines": 7,
+    "number_line": "6 / 35",
+    "title_candidates": [
+      "06 / PART 02 - AUTO",
+      "It picks the right AL",
+      "Type the job. Auto sends it to the best engine and says why-"
+    ]
+  },
+  "7": {
+    "count": 50,
+    "frame": "frames/frame_000440.jpg",
+    "timestamp": "03:39.5",
+    "lines": 31,
+    "number_line": "7 / 35",
+    "title_candidates": [
+      "ONE KEY VAULT",
+      "One vault. Every key.",
+      "Connect your apps once. Every Al uses the tools you pay for.",
+      "\u2022REAL SCREEN FROM THE APP",
+      "Every model, agent and app you use, in one place. Connect what is missing and fix what",
+      "needs attention."
+    ]
+  },
+  "8": {
+    "count": 18,
+    "frame": "frames/frame_000570.jpg",
+    "timestamp": "04:44.5",
+    "lines": 19,
+    "number_line": "8 / 35",
+    "title_candidates": [
+      "08 / PART 03 \u2022",
+      "ONE KEY VAULT",
+      "Paste a key once.",
+      "Paste it once",
+      "Shared behind the scenes",
+      "Locked to you."
+    ]
+  },
+  "9": {
+    "count": 53,
+    "frame": "frames/frame_000592.jpg",
+    "timestamp": "04:55.5",
+    "lines": 39,
+    "number_line": "9 / 35",
+    "title_candidates": [
+      "09 / PART 04 \u2022",
+      "Agents, not just Al.",
+      "Make an agent for any job. Agents can start their own helpers.",
+      "\u2022 REAL SCREEN FROM THE APP",
+      "Starter agents",
+      "Your own agents, in one place. Give each a name, a persona, a task and the tools it may use."
+    ]
+  },
+  "10": {
+    "count": 35,
+    "frame": "frames/frame_000860.jpg",
+    "timestamp": "07:09.5",
+    "lines": 16,
+    "number_line": "10 / 35",
+    "title_candidates": [
+      "10 / PART 04 \u2022 WHO CONTROLS WHO",
+      "One agent runs the rest.",
+      "Writes the code.",
+      "Now all in one place",
+      "The boss. Great, but costly.",
+      "Runs the team."
+    ]
+  },
+  "13": {
+    "count": 68,
+    "frame": "frames/frame_000909.jpg",
+    "timestamp": "07:34.0",
+    "lines": 19,
+    "number_line": "13 / 35",
+    "title_candidates": [
+      "13 / PART 06 \u2022",
+      "Als don't share notes.",
+      "Push and pull",
+      "Now: one brain",
+      "Both bots stay in sync.",
+      "Every Al reads it."
+    ]
+  },
+  "14": {
+    "count": 48,
+    "frame": "frames/frame_000956.jpg",
+    "timestamp": "07:57.5",
+    "lines": 46,
+    "number_line": "14 / 35",
+    "title_candidates": [
+      "14 / PART 06 \u2022",
+      "One brain for every Al.",
+      "All about you, your memories and your skills. In one place.",
+      "\u2022 REAL SCREEN FROM THE APP",
+      "\u2022 From OrtHub 7 notes, 9 liniks, changed 4 hours ago",
+      "Your notes and skills, the context every agent works from."
+    ]
+  },
+  "15": {
+    "count": 53,
+    "frame": "frames/frame_001119.jpg",
+    "timestamp": "09:19.0",
+    "lines": 45,
+    "number_line": "15 / 35",
+    "title_candidates": [
+      "15 / PART 07 \u2022",
+      "My tools, inside.",
+      "No more tabs and windows. Run each tool on the Al that does it best.",
+      "REAL SCREEN FROM THE APP",
+      "All in one place",
+      "Ten tools that are buit in and ready to use. Answer a short form, get a finished draft, and keep"
+    ]
+  },
+  "17": {
+    "count": 60,
+    "frame": "frames/frame_001260.jpg",
+    "timestamp": "10:29.5",
+    "lines": 22,
+    "number_line": "17 / 35",
+    "title_candidates": [
+      "17 / PART 09 \u2022",
+      "SUBSCRIPTIONS",
+      "What am /spending?",
+      "Every subscription in one tab, and the total each month.",
+      "\u2022 REAL SCREEN, SAMPLE DATA",
+      "Subscriptions"
+    ]
+  },
+  "18": {
+    "count": 79,
+    "frame": "frames/frame_001391.jpg",
+    "timestamp": "11:35.0",
+    "lines": 14,
+    "number_line": "18 / 35",
+    "title_candidates": [
+      "18 / PART 10 \u2022 100-DAY CHALLENGE",
+      "The 100-Day Challenge.",
+      "\u2022 THE DAILY TRACKER",
+      "THE VISUALIZER",
+      "100 \u2022 Duy Fiest \u2022 Cleet Chaltege",
+      "Day 60 ce 300)"
+    ]
+  },
+  "19": {
+    "count": 53,
+    "frame": "frames/frame_001756.jpg",
+    "timestamp": "14:37.5",
+    "lines": 61,
+    "number_line": "19 / 35",
+    "title_candidates": [
+      "19 / PART 11 \u2022 DIGITAL PRODUCT SUITE",
+      "Build a product, sell it.",
+      "Inspired by Iman Gadzhi. Idea to launch, step by step.",
+      "REAL SCREEN FROM THE APP",
+      "DIGITAL PRODUCY",
+      "g BUILO IT \u2022 STEP 7 OF 7: READY TO SELL"
+    ]
+  },
+  "20": {
+    "count": 32,
+    "frame": "frames/frame_001965.jpg",
+    "timestamp": "16:22.0",
+    "lines": 14,
+    "number_line": "20 / 35",
+    "title_candidates": [
+      "20 / PART 11 \u2022 TWO WAYS TO GET PAID",
+      "Two ways to get paid.",
+      "Sell a service",
+      "Sell a product",
+      "With the Product Suite.",
+      "Pick one, or both."
+    ]
+  },
+  "21": {
+    "count": 97,
+    "frame": "frames/frame_001992.jpg",
+    "timestamp": "16:35.5",
+    "lines": 10,
+    "number_line": "21 / 35",
+    "title_candidates": [
+      "21 / PART 12 \u2022 PERSONAL BRAND",
+      "Personal brand pays.",
+      "YOUTUBE SUBSCRIBERS",
+      "PAID BY GOOGLE",
+      "Just crossed it.",
+      "From YouTube."
+    ]
+  },
+  "22": {
+    "count": 26,
+    "frame": "frames/frame_002105.jpg",
+    "timestamp": "17:32.0",
+    "lines": 30,
+    "number_line": "22 / 35",
+    "title_candidates": [
+      "AI Thumbnail Studio.",
+      "\u2022REAL SCREEN FROM THE APP",
+      "Make thumbnails",
+      "Editing V20 of 20. Generate makes V21 from it.",
+      "V2U \u2022 11-2/ 20:42 - 2K Nano Banana Pro v editing this version",
+      "Ultimate Dashboard"
+    ]
+  },
+  "25": {
+    "count": 55,
+    "frame": "frames/frame_002253.jpg",
+    "timestamp": "18:46.0",
+    "lines": 35,
+    "number_line": "25 / 35",
+    "title_candidates": [
+      "25 / PART 14 \u2022",
+      "One giant library any bot can pull from. Search skills and tools.",
+      "\u2022 REAL SCREEN \u2022 LIBRARY SEARCH",
+      "Al Systems Library",
+      "Every system from the classroom, ready to open. 99 tools in 13 categories, each one runs on",
+      "the engine you pick."
+    ]
+  },
+  "27": {
+    "count": 42,
+    "frame": "frames/frame_002456.jpg",
+    "timestamp": "20:27.5",
+    "lines": 19,
+    "number_line": "27 / 35",
+    "title_candidates": [
+      "27 / PART 16 \u2022 THE OLD WAY",
+      "The old way: a zip file.",
+      "A bug gets fixed",
+      "A zip in Skool",
+      "Everyone downloads",
+      "The Product Suite."
+    ]
+  },
+  "28": {
+    "count": 49,
+    "frame": "frames/frame_002472.jpg",
+    "timestamp": "20:35.5",
+    "lines": 21,
+    "number_line": "28 / 35",
+    "title_candidates": [
+      "28 / PART 16 \u2022",
+      "Your Skool email. A code. You're in.",
+      "app.aisystemssociety.io",
+      "REAL SCREEN FROM THE APP",
+      "Get a 6 digit code.",
+      "Sign in to Al Agent OS"
+    ]
+  },
+  "29": {
+    "count": 40,
+    "frame": "frames/frame_002574.jpg",
+    "timestamp": "21:26.5",
+    "lines": 17,
+    "number_line": "29 / 35",
+    "title_candidates": [
+      "29 / PART 17 \u2022",
+      "The open source base.",
+      "Talks to the database.",
+      "Free dashboard starter."
+    ]
+  },
+  "30": {
+    "count": 19,
+    "frame": "frames/frame_002615.jpg",
+    "timestamp": "21:47.0",
+    "lines": 16,
+    "number_line": "30 / 35",
+    "title_candidates": [
+      "30 / PART 17 \u2022",
+      "How it runs online.",
+      "Sign in codes by email.",
+      "The Postgres database.",
+      "Hosting and cron jobs.",
+      "Upstash Redis"
+    ]
+  },
+  "31": {
+    "count": 58,
+    "frame": "frames/frame_002635.jpg",
+    "timestamp": "21:57.0",
+    "lines": 17,
+    "number_line": "31 / 35",
+    "title_candidates": [
+      "31 / PART 17 \u2022 LOCKED DOWN",
+      "Built and tested. Going live next.",
+      "Row level security",
+      "You only see your rows.",
+      "AES 256, per member.",
+      "The last 4 characters."
+    ]
+  },
+  "32": {
+    "count": 36,
+    "frame": "frames/frame_002724.jpg",
+    "timestamp": "22:41.5",
+    "lines": 31,
+    "number_line": "32 / 35",
+    "title_candidates": [
+      "32 / PART 17 \u2022 ATTACK TESTS",
+      "I attacked my own app.",
+      "11 OF 11 PASSED",
+      "\u2022 SECURITY ATTACK SUITE \u2022",
+      "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+      "box/workspace/society-os (security-hardening) $ pnpm execplaywright test e2e/attack.spec.ts"
+    ]
+  },
+  "33": {
+    "count": 68,
+    "frame": "frames/frame_002748.jpg",
+    "timestamp": "22:53.5",
+    "lines": 21,
+    "number_line": "33 / 35",
+    "title_candidates": [
+      "Build your own.",
+      "Open a folder",
+      "Read the plan",
+      "Check in each day.",
+      "Say yes or fix it.",
+      "Into Claude Code"
+    ]
+  },
+  "34": {
+    "count": 6,
+    "frame": "frames/frame_002806.jpg",
+    "timestamp": "23:22.5",
+    "lines": 50,
+    "number_line": "34 / 36",
+    "title_candidates": [
+      "34 / PART 18 \u2022 THE PROMPT",
+      "The full prompt.",
+      "SCROLL FOR ALL OF",
+      "\u2022 THE FULL PROMPT",
+      "PASTE INTO CLAUDE CODE OR CODEX",
+      "orange for anything waiting on the member, red for errors only. No green anywhere except a small Connected dot. Real"
+    ]
+  },
+  "35": {
+    "count": 46,
+    "frame": "frames/frame_002867.jpg",
+    "timestamp": "23:53.0",
+    "lines": 21,
+    "number_line": "35 / 36",
+    "title_candidates": [
+      "The most powerful tool I've ever released.",
+      "Enter your email",
+      "Your Skool email.",
+      "Pushed to you.",
+      "Access everything.",
+      "skool.com/aisystems"
+    ]
+  },
+  "36": {
+    "count": 40,
+    "frame": "frames/frame_002918.jpg",
+    "timestamp": "24:18.5",
+    "lines": 36,
+    "number_line": "36 / 36",
+    "title_candidates": [
+      "36 / THE STACK",
+      "Everything you get.",
+      "5 workshop bots",
+      "12 more Grok Bots",
+      "Chief of Staff to Client Success.",
+      "YouTube, content, leads, sales."
+    ]
+  }
+}
