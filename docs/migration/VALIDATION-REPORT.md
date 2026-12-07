@@ -63,8 +63,9 @@ git push -u origin migration/consolidation
 
 | Component | Tree Parity (`git diff`) | Preserved Commits | Native Tests | Build | Verified At |
 |---|---|---|---|---|---|
-| `schemas/` + `tests/contracts/` | N/A | N/A | `PENDING` | N/A | — |
-| `apps/ceh` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
+| Foundation (`make doctor`) | N/A | N/A | **PASS** (`git 2.54.0`, `git-subtree`, `python3 3.15.2`, `uv 0.11.6`, `node v24.22.1`, `npm 11.19.1`, `go 1.26.10`, `ffmpeg 9.1`, `docker 29.10.0`, `gh 2.105.0`) | N/A | 2026-12-07 (`453aea0`) |
+| `schemas/` + `tests/contracts/` | N/A | N/A | **PASS** (4 ok, 1 skipped pre-CEH; re-run for 5/5) | N/A | 2026-12-07 (`453aea0`) |
+| `apps/ceh` | **PASS** (`0 diff` vs `ad1e1333`) | Imported (894 objects; re-verifying DAG count) | `PENDING` (halted on `git log -- <prefix>` false-positive, now fixed) | `PENDING` | 2026-12-07 |
 | `services/aios` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
 | `apps/video-factory` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
 | `apps/reel-factory` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |

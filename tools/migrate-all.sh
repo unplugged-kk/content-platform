@@ -10,11 +10,20 @@ cd "$ROOT_DIR"
 ORDER=(ceh aios video-factory reel-factory contentforge)
 
 for app in "${ORDER[@]}"; do
+  case "$app" in
+    aios) prefix="services/aios" ;;
+    *)    prefix="apps/$app" ;;
+  esac
+
   echo ""
   echo "============================================================"
-  echo "Phase 3 Import Step: $app"
+  echo "Phase 3 Import Step: $app ($prefix)"
   echo "============================================================"
-  bash "$SCRIPT_DIR/migrate-repo.sh" "$app" ${1+"$@"}
+  if [ -d "$prefix" ]; then
+    echo "  [SKIP IMPORT] $prefix already exists; running verification only."
+  else
+    bash "$SCRIPT_DIR/migrate-repo.sh" "$app" ${1+"$@"}
+  fi
   bash "$SCRIPT_DIR/verify-migration.sh" "$app"
 done
 

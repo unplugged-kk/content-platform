@@ -124,5 +124,5 @@ git subtree add \
 echo "Verifying exact tree parity (contents + modes) between ${PINNED_SHA} and HEAD:${TARGET_PREFIX}..."
 git diff --exit-code "$PINNED_SHA" "HEAD:${TARGET_PREFIX}"
 
-COMMIT_COUNT="$(git log --oneline -- "$TARGET_PREFIX" | wc -l | tr -d ' ')"
+COMMIT_COUNT="$(git rev-list --count "$PINNED_SHA")"
 echo "SUCCESS: Imported $APP into $TARGET_PREFIX ($COMMIT_COUNT history commits preserved, 0 tree diff)."
