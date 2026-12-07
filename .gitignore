@@ -1,0 +1,22 @@
+# graft / trail local graph caches — regenerable, not committed
+/graft/
+/.trail/cache/
+/.code-review-graph/
+
+# OS & editor junk
+.DS_Store
+*.swp
+*.swo
+
+# Secrets & local environment files (never commit)
+.env
+.env.*
+!.env.example
+
+# Language build / test caches at root
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+coverage/

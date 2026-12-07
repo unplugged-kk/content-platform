@@ -1,0 +1,12 @@
+# Default platform ownership
+* @unplugged-kk
+
+/apps/contentforge/ @unplugged-kk
+/apps/video-factory/ @unplugged-kk
+/apps/reel-factory/ @unplugged-kk
+/apps/ceh/ @unplugged-kk
+/services/aios/ @unplugged-kk
+/schemas/ @unplugged-kk
+/tests/contracts/ @unplugged-kk
+/tools/ @unplugged-kk
+/.github/workflows/ @unplugged-kk
