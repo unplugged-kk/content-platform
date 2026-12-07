@@ -1,0 +1,242 @@
+id: CEH-0048
+name: motion-canvas/motion-canvas
+url: https://github.com/motion-canvas/motion-canvas
+aliases: []
+type: renderer
+status: CANDIDATE
+created: '2026-11-10T15:39:32+00:00'
+description: Visualize Your Ideas With Code
+capabilities:
+- motion-graphics
+- rendering
+local:
+  paths: []
+  state: {}
+  modified: false
+upstream:
+  strategy: PINNED
+  remote: https://github.com/motion-canvas/motion-canvas
+  default_branch: main
+  forks: []
+  pins:
+  - commit: 7b91435c301d530351dcf5ebb91dd139c002e405
+    at: '2026-11-10T15:39:35+00:00'
+    by: ceh inspect
+    note: commit read at inspection
+  pinned_commit: 7b91435c301d530351dcf5ebb91dd139c002e405
+  latest_commit: 7b91435c301d530351dcf5ebb91dd139c002e405
+  latest_release: &id002
+    tag: v3.17.2
+    published_at: '2024-12-14T20:26:49Z'
+  last_checked: '2026-11-10T16:34:05+00:00'
+  checks:
+  - at: '2026-11-10T16:04:47+00:00'
+    latest: 7b91435c301d530351dcf5ebb91dd139c002e405
+    flags:
+    - up-to-date
+  - at: '2026-11-10T16:22:40+00:00'
+    latest: 7b91435c301d530351dcf5ebb91dd139c002e405
+    flags:
+    - up-to-date
+  - at: '2026-11-10T16:34:05+00:00'
+    latest: 7b91435c301d530351dcf5ebb91dd139c002e405
+    flags: &id001
+    - up-to-date
+  flags: *id001
+meta:
+  full_name: motion-canvas/motion-canvas
+  description: Visualize Your Ideas With Code
+  topics:
+  - animation
+  - presentation
+  - visualization
+  licence_spdx: MIT
+  default_branch: main
+  pushed_at: '2026-07-02T20:01:32Z'
+  archived: false
+  stars: 19760
+  is_fork: false
+  parent: null
+  language: TypeScript
+  latest_release: *id002
+notes: []
+history:
+- at: '2026-11-10T15:39:33+00:00'
+  from: null
+  to: DISCOVERED
+  by: ceh add
+  note: ''
+- at: '2026-11-10T15:39:33+00:00'
+  from: DISCOVERED
+  to: INSPECTING
+  by: ceh inspect
+  note: ''
+- at: '2026-11-10T15:39:39+00:00'
+  from: INSPECTING
+  to: SANDBOXED
+  by: ceh inspect
+  note: read statically in the lab; nothing executed
+- at: '2026-11-10T15:39:39+00:00'
+  from: SANDBOXED
+  to: CANDIDATE
+  by: ceh evaluate
+  note: score 2.93 at coverage 0.7
+updated: '2026-11-10T16:34:05+00:00'
+licence:
+  spdx: MIT
+  class: permissive
+  gate: pass
+  source: github-api
+  assets:
+    media_files: 9
+    font_files: 0
+    model_files: 0
+    nested_licence_files: []
+  notes:
+  - Bundled media, fonts or models may carry their own terms; the code licence does not cover them by default.
+dependencies:
+  manifests:
+  - package.json
+  - packages/2d/package.json
+  - packages/core/package.json
+  - packages/create/package.json
+  - packages/docs/package.json
+  - packages/e2e/package.json
+  - packages/examples/package.json
+  - packages/ffmpeg/package.json
+  - packages/internal/package.json
+  - packages/player/package.json
+  - packages/template/package.json
+  - packages/ui/package.json
+  - packages/vite-plugin/package.json
+  npm: {}
+  npm_dev:
+    '@commitlint/cli': ^19.4.0
+    '@commitlint/config-conventional': ^19.2.2
+    '@typescript-eslint/eslint-plugin': ^6.11.0
+    '@typescript-eslint/parser': ^6.11.0
+    eslint: ^8.54.0
+    eslint-plugin-tsdoc: ^0.2.17
+    husky: ^9.1.5
+    lerna: ^8.1.8
+    lint-staged: ^15.2.9
+    prettier: ^3.3.3
+    prettier-plugin-organize-imports: ^4.0.0
+    typescript: ^5.2.2
+    vite: ^4.5.0
+  install_hooks:
+    prepare: husky install
+security:
+  gate: review
+  worst: medium
+  findings:
+  - severity: medium
+    kind: secret-shaped string in test, docs or comment (hardcoded credential)
+    path: packages/docs/docusaurus.config.js:105
+  - severity: medium
+    kind: npm prepare hook runs on install
+    path: 'package.json: husky install'
+  finding_count: 2
+  scanned_files: 895
+  notes: []
+compatibility:
+  agents: []
+  renderers: []
+files:
+  count: 1059
+  skills: []
+analysed_commit: 7b91435c301d530351dcf5ebb91dd139c002e405
+alternatives:
+- id: CEH-0014
+  name: heygen-com/hyperframes
+  status: PRODUCTION
+  shared:
+  - motion-graphics
+  - rendering
+  overlap: 1.0
+- id: CEH-0018
+  name: LottieFiles/motion-design-skill
+  status: CANDIDATE
+  shared:
+  - motion-graphics
+  overlap: 0.5
+- id: CEH-0002
+  name: charlie947/motion-graphics-skills
+  status: PARKED
+  shared:
+  - motion-graphics
+  - rendering
+  overlap: 1.0
+- id: CEH-0012
+  name: cth9191/animate
+  status: SANDBOXED
+  shared:
+  - motion-graphics
+  - rendering
+  overlap: 1.0
+- id: CEH-0001
+  name: AbubakrChan/product-launch-motion
+  status: PARKED
+  shared:
+  - motion-graphics
+  overlap: 0.5
+- id: CEH-0003
+  name: howseen-ai/claude-motion-design
+  status: PARKED
+  shared:
+  - motion-graphics
+  overlap: 0.5
+- id: CEH-0004
+  name: Barty-Bart/motion-graphics
+  status: PARKED
+  shared:
+  - motion-graphics
+  overlap: 0.5
+- id: CEH-0005
+  name: whaleyxbt/claude-motion
+  status: PARKED
+  shared:
+  - motion-graphics
+  overlap: 0.5
+recommendation: 'COMPARE before adopting: overlaps heygen-com/hyperframes (PRODUCTION) on motion-graphics, rendering. Run
+  `ceh compare CEH-0048 CEH-0014`.'
+inspected: '2026-11-10T15:46:38+00:00'
+evaluation:
+  manual: {}
+  at: '2026-11-10T15:46:38+00:00'
+  criteria:
+    workflow_completeness:
+      score: 1
+      basis: 'skills, scripts, examples, tests present: [False, False, False, False]'
+    reusability:
+      score: 4
+      basis: resource type renderer
+    agent_compatibility:
+      score: 0
+      basis: 'agents detected: none'
+    maintainability:
+      score: 3
+      basis: last push 130 days ago
+    documentation:
+      score: 4
+      basis: top-level README 5248 chars
+    licence_suitability:
+      score: 5
+      basis: MIT (permissive)
+    security:
+      score: 3
+      basis: 2 findings, worst medium
+    integration_complexity:
+      score: 4
+      basis: '0 runtime dependencies; install hooks: [''prepare'']'
+    visual_quality:
+      score: null
+      basis: 'needs a benchmark: render a sample and record it with --score'
+    performance:
+      score: null
+      basis: 'needs a benchmark: render a sample and record it with --score'
+  weighted_score: 2.93
+  evidence_coverage: 0.7
+  gates:
+    licence: pass
+    security: review

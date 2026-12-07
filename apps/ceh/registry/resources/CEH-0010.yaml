@@ -1,0 +1,297 @@
+id: CEH-0010
+name: motiondivision/motion
+url: https://github.com/motiondivision/motion
+aliases: []
+type: template
+status: PARKED
+created: '2026-11-10T15:28:31+00:00'
+description: A modern animation library for React and JavaScript
+capabilities:
+- transitions
+local:
+  paths:
+  - /Users/kishore/git/creative-engineering-hub/lab/clones/CEH-0010
+  state:
+    /Users/kishore/git/creative-engineering-hub/lab/clones/CEH-0010:
+      git: true
+      head: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+      branch: main
+      origin: https://github.com/motiondivision/motion
+      checkout: object-only
+      uncommitted: []
+      uncommitted_count: 0
+  modified: false
+upstream:
+  strategy: PINNED
+  remote: https://github.com/motiondivision/motion
+  default_branch: main
+  forks: []
+  pins:
+  - commit: e6bf03ead39cae7a2c5f8fe902ce8a9c1a9a22e8
+    at: '2026-11-10T15:28:31+00:00'
+    by: ceh migrate
+    note: 'pin recorded by earlier research: vf_audit_1, vf_audit_2'
+  pinned_commit: e6bf03ead39cae7a2c5f8fe902ce8a9c1a9a22e8
+  latest_commit: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+  latest_release: null
+  last_checked: '2026-11-10T16:32:29+00:00'
+  checks:
+  - at: '2026-11-10T15:35:38+00:00'
+    latest: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+    flags:
+    - new-commits
+  - at: '2026-11-10T16:03:04+00:00'
+    latest: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+    flags:
+    - new-commits
+    - local-conflict
+  - at: '2026-11-10T16:17:45+00:00'
+    latest: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+    flags:
+    - new-commits
+    - local-conflict
+  - at: '2026-11-10T16:21:07+00:00'
+    latest: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+    flags:
+    - new-commits
+    - local-conflict
+  - at: '2026-11-10T16:32:29+00:00'
+    latest: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+    flags: &id001
+    - new-commits
+  flags: *id001
+meta:
+  full_name: motiondivision/motion
+  description: A modern animation library for React and JavaScript
+  topics:
+  - animation
+  - animation-js
+  - motion
+  - react
+  - reactanimations
+  - spring
+  licence_spdx: MIT
+  default_branch: main
+  pushed_at: '2026-11-10T14:40:21Z'
+  archived: false
+  stars: 35047
+  is_fork: false
+  parent: null
+  language: TypeScript
+notes:
+- Web UI animation library, not a video workflow. Not the same as motiondivision/ai-kit.
+history:
+- at: '2026-11-10T15:28:31+00:00'
+  from: null
+  to: DISCOVERED
+  by: ceh migrate
+  note: Web UI animation library, not a video workflow. Not the same as motiondivision/ai-kit.
+- at: '2026-11-10T15:28:31+00:00'
+  from: DISCOVERED
+  to: PARKED
+  by: ceh migrate
+  note: recorded from historical evidence (REFERENCE)
+updated: '2026-11-10T16:32:29+00:00'
+historical:
+  group: B
+  previous_decision: REFERENCE
+  evidence:
+  - ~/git/video-factory/docs/research/motion-design-integration/01-repository-audit.md
+  - ~/git/video-factory/docs/research/video-factory-evolution/repository-audit.md
+  note: Web UI animation library, not a video workflow. Not the same as motiondivision/ai-kit.
+licence:
+  spdx: MIT
+  class: permissive
+  gate: pass
+  source: github-api
+  assets:
+    media_files: 10
+    font_files: 0
+    model_files: 0
+    nested_licence_files:
+    - packages/framer-motion/LICENSE.md
+    - packages/motion-dom/LICENSE.md
+    - packages/motion-utils/LICENSE.md
+    - packages/motion/LICENSE.md
+  notes:
+  - Bundled media, fonts or models may carry their own terms; the code licence does not cover them by default.
+dependencies:
+  manifests:
+  - dev/html/package.json
+  - dev/next/package.json
+  - dev/react-19/package.json
+  - dev/react/package.json
+  - dev/remix/package.json
+  - package.json
+  - packages/config/package.json
+  - packages/framer-motion/package.json
+  - packages/motion-dom/package.json
+  - packages/motion-utils/package.json
+  - packages/motion/package.json
+  npm: {}
+  npm_dev:
+    '@cypress/webpack-preprocessor': ^6.0.1
+    '@gsap/react': ^2.1.0
+    '@playwright/test': ^1.48.0
+    '@rollup/plugin-alias': ^5.1.0
+    '@rollup/plugin-node-resolve': ^15.2.3
+    '@rollup/plugin-replace': ^5.0.5
+    '@rollup/plugin-terser': ^0.4.4
+    '@testing-library/dom': ^8.16.0
+    '@testing-library/jest-dom': ^6.4.2
+    '@testing-library/react': 16.0.1
+    '@types/jest': ^29.5.12
+    '@types/node': ^18.6.3
+    '@types/react': ^18.3.1
+    '@types/react-dom': ^18.3.1
+    '@types/styled-components': ^5.1.25
+    animejs: ^3.2.2
+    concurrently: ^7.3.0
+    convert-tsconfig-paths-to-webpack-aliases: ^0.9.2
+    cypress: '4'
+    dotenv: ^17.2.3
+    esbuild: ^0.25.0
+    gsap: ^3.12.5
+    jest: ^29.7.0
+    jest-environment-jsdom: ^29.7.0
+    jest-junit: ^16.0.0
+    jest-watch-typeahead: ^2.2.2
+    lerna: ^4.0.0
+    path-browserify: ^1.0.1
+    prettier: ^2.5.1
+    react: ^18.3.1
+    react-dev-utils: ^12.0.1
+    react-dom: ^18.3.1
+    rollup: 4.59.0
+    rollup-plugin-analyzer: ^4.0.0
+    rollup-plugin-dts: 6.1.0
+    rollup-plugin-preserve-directives: ^0.4.0
+    rollup-plugin-sourcemaps: ^0.6.3
+    rollup-plugin-visualizer: ^5.14.0
+    start-server-and-test: ^1.14.0
+    ts-jest: ^29.1.2
+    ts-loader: ^9.5.1
+    turbo: 2.x
+    type-fest: ^1.0.1
+    typescript: 5.4.3
+    yarn-deduplicate: ^1.1.1
+  install_hooks:
+    prepare: turbo run build measure
+security:
+  gate: review
+  worst: medium
+  findings:
+  - severity: medium
+    kind: npm prepare hook runs on install
+    path: 'package.json: turbo run build measure'
+  finding_count: 1
+  scanned_files: 2099
+  notes:
+  - 1 large or binary files not scanned
+  - osv.dev checked 0 pinned packages
+compatibility:
+  agents:
+  - agent-skills-format
+  - antigravity
+  - claude-code
+  - codex
+  - opencode
+  renderers:
+  - browser
+files:
+  count: 3557
+  skills:
+  - .agents/skills/fix/SKILL.md
+  - .agents/skills/improve/SKILL.md
+analysed_commit: cdced3d0696601ea4b3eb1dc7205be1426f74c13
+alternatives:
+- id: CEH-0014
+  name: heygen-com/hyperframes
+  status: PRODUCTION
+  shared:
+  - transitions
+  overlap: 1.0
+- id: CEH-0018
+  name: LottieFiles/motion-design-skill
+  status: CANDIDATE
+  shared:
+  - transitions
+  overlap: 1.0
+- id: CEH-0001
+  name: AbubakrChan/product-launch-motion
+  status: PARKED
+  shared:
+  - transitions
+  overlap: 1.0
+- id: CEH-0003
+  name: howseen-ai/claude-motion-design
+  status: PARKED
+  shared:
+  - transitions
+  overlap: 1.0
+- id: CEH-0005
+  name: whaleyxbt/claude-motion
+  status: PARKED
+  shared:
+  - transitions
+  overlap: 1.0
+- id: CEH-0007
+  name: feitangyuan/onetake
+  status: RESTRICTED
+  shared:
+  - transitions
+  overlap: 1.0
+- id: CEH-0013
+  name: nateherkai/herk-edit-kit
+  status: PARKED
+  shared:
+  - transitions
+  overlap: 1.0
+- id: CEH-0016
+  name: remotion-dev/skills
+  status: REJECTED
+  shared:
+  - transitions
+  overlap: 1.0
+recommendation: 'COMPARE before adopting: overlaps heygen-com/hyperframes (PRODUCTION) on transitions. Run `ceh compare CEH-0010
+  CEH-0014`.'
+inspected: '2026-11-10T15:47:49+00:00'
+evaluation:
+  manual: {}
+  at: '2026-11-10T15:47:49+00:00'
+  criteria:
+    workflow_completeness:
+      score: 4
+      basis: 'skills, scripts, examples, tests present: [True, True, False, True]'
+    reusability:
+      score: 3
+      basis: resource type template
+    agent_compatibility:
+      score: 5
+      basis: 'agents detected: agent-skills-format, antigravity, claude-code, codex, opencode'
+    maintainability:
+      score: 5
+      basis: last push 0 days ago
+    documentation:
+      score: 4
+      basis: top-level README 7409 chars
+    licence_suitability:
+      score: 5
+      basis: MIT (permissive)
+    security:
+      score: 3
+      basis: 1 findings, worst medium
+    integration_complexity:
+      score: 4
+      basis: '0 runtime dependencies; install hooks: [''prepare'']'
+    visual_quality:
+      score: null
+      basis: 'needs a benchmark: render a sample and record it with --score'
+    performance:
+      score: null
+      basis: 'needs a benchmark: render a sample and record it with --score'
+  weighted_score: 4.21
+  evidence_coverage: 0.7
+  gates:
+    licence: pass
+    security: review
