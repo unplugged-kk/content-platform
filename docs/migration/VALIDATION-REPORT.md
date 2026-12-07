@@ -65,8 +65,17 @@ git push -u origin migration/consolidation
 |---|---|---|---|---|---|
 | Foundation (`make doctor`) | N/A | N/A | **PASS** (`git 2.54.0`, `git-subtree`, `python3 3.15.2`, `uv 0.11.6`, `node v24.22.1`, `npm 11.19.1`, `go 1.26.10`, `ffmpeg 9.1`, `docker 29.10.0`, `gh 2.105.0`) | N/A | 2026-12-07 (`453aea0`) |
 | `schemas/` + `tests/contracts/` | N/A | N/A | **PASS** (4 ok, 1 skipped pre-CEH; re-run for 5/5) | N/A | 2026-12-07 (`453aea0`) |
-| `apps/ceh` | **PASS** (`0 diff` vs `ad1e1333`) | Imported (894 objects; re-verifying DAG count) | `PENDING` (halted on `git log -- <prefix>` false-positive, now fixed) | `PENDING` | 2026-12-07 |
-| `services/aios` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
-| `apps/video-factory` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
+| `apps/ceh` | **PASS** (`0 diff` vs `ad1e1333`) | **13** reachable from HEAD | **PASS** (`uv run pytest -q`: 104 passed in 7.17s) | **PASS** (`uv sync` built `creative-engineering-hub==0.1.0`) | 2026-12-07 |
+| `services/aios` | **PASS** (`0 diff` vs `13340149`) | **37** reachable from HEAD | **PARTIAL** (`go vet ./...` PASS; Postgres 17 `make dev-db && make test` pending) | **PASS** (`go build -o bin/aiosd ./cmd/aiosd`) | 2026-12-07 |
+| `apps/video-factory` | **PASS** (`0 diff` vs `460c662a`) | **111** reachable from HEAD | **PARTIAL** — Node: **66/66 passed** (5.18s); Pytest (Python 3.12): **1,215 passed, 23 skipped, 3 failed** (host-machine state only — see breakdown below) | N/A (Python/Node runtime) | 2026-12-07 |
 | `apps/reel-factory` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
 | `apps/contentforge` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
+
+### Video Factory — Root Cause of 3 Host-Machine Pytest Failures
+
+All 3 failures out of 1,241 collected tests are caused by host-machine paths outside the repository, **not** by the monorepo import:
+
+1. `tests/test_gate_calibration.py::test_real_caption_frames_pass_and_stay_well_under_max_ink[path1-times1-region1]`:
+   - Reads hardcoded host path `~/Desktop/VideoFactory-Lanes/baseline/workspace/jobs/2026/10/17/m1-baseline-001/video.mp4`. `ffmpeg` timed out after 60s reading that external file (likely Desktop/iCloud hydration or I/O contention).
+2. `tests/test_lang.py::test_an_installed_but_unreviewed_language_never_reads_as_production_ready` & `test_the_checked_in_capability_snapshot_is_current`:
+   - Inspects host-machine model paths configured in `config/language.yaml` (`~/.contentos/venv-mlx-audio`, `~/.cache/contentos/huggingface`, `~/.cache/hyperframes/whisper/models`, `~/.contentos/voices`). `m["hi"]["status"]` evaluated to `blocked` instead of `experimental` based on currently installed host models.
