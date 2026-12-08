@@ -1,7 +1,7 @@
 # Migration Validation Report
 
-- **Last Updated**: 2026-12-07
-- **Overall Cutover Readiness**: **NOT READY** (Phase 3 Git imports and native test suites have not yet been executed due to Shell execution restrictions in the autonomous agent environment).
+- **Last Updated**: 2026-12-08
+- **Overall Cutover Readiness**: **IN PROGRESS (5 of 5 repos imported & pushed to `origin/migration/consolidation` at `de4210b`; 3 of 5 apps fully `VALIDATED`, AIOS Postgres 17 tests & 5/5 contract test re-run remaining)**
 
 ---
 
@@ -68,8 +68,8 @@ git push -u origin migration/consolidation
 | `apps/ceh` | **PASS** (`0 diff` vs `ad1e1333`) | **13** reachable from HEAD | **PASS** (`uv run pytest -q`: 104 passed in 7.17s) | **PASS** (`uv sync` built `creative-engineering-hub==0.1.0`) | 2026-12-07 |
 | `services/aios` | **PASS** (`0 diff` vs `13340149`) | **37** reachable from HEAD | **PARTIAL** (`go vet ./...` PASS; Postgres 17 `make dev-db && make test` pending) | **PASS** (`go build -o bin/aiosd ./cmd/aiosd`) | 2026-12-07 |
 | `apps/video-factory` | **PASS** (`0 diff` vs `460c662a`) | **111** reachable from HEAD | **PARTIAL** — Node: **66/66 passed** (5.18s); Pytest (Python 3.12): **1,215 passed, 23 skipped, 3 failed** (host-machine state only — see breakdown below) | N/A (Python/Node runtime) | 2026-12-07 |
-| `apps/reel-factory` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
-| `apps/contentforge` | `PENDING` | `PENDING` | `PENDING` | `PENDING` | — |
+| `apps/reel-factory` | **PASS** (`0 diff` vs `bc770cab`) | **2** reachable from HEAD | **PASS** (`uv run pytest -v`: 6/6 passed in 7.06s) | **PASS** (`frontend`: `npm ci && tsc && vite build` in 255ms) | 2026-12-07 |
+| `apps/contentforge` | **PASS** (`0 diff` vs `68dc6ed5`) | **180** reachable from HEAD | **PASS** — `npm run check` (`tsc`): **0 errors**; `npm run test:unit`: **1,324 passed, 0 failed, 1 skipped** (live PG) in 3.97s | **PASS** (`npm run build`: client 6.69s + marketing + server `dist/index.cjs` 113ms + migrations) | 2026-12-08 |
 
 ### Video Factory — Root Cause of 3 Host-Machine Pytest Failures
 

@@ -1,5 +1,5 @@
 -- Phase 2 first slice (D-010, D-014). No knowledge tables, no scheduler, no cost ledger.
-create extension if not exists pgcrypto;
+create extension if not exists pgcrypto with schema public;
 
 create table tasks (
   id uuid primary key default gen_random_uuid(),

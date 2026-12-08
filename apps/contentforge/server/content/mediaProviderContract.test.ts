@@ -134,10 +134,11 @@ describe("media provider contract certification", () => {
     );
   });
 
-    it("produces and validates real local speech", { skip: localSpeech.ok ? false : localSpeech.reason }, async () => {
+  it("produces and validates real local speech", { skip: localSpeech.ok ? false : localSpeech.reason }, async () => {
     const provider = createMacosSayProvider({
       MACOS_SAY_ENABLED: "true",
       MACOS_SAY_VOICES: "Samantha",
+      PATH: process.env.PATH,
     });
     const output = await provider.generate({
       kind: "audio",
