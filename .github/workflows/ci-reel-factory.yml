@@ -1,0 +1,50 @@
+name: CI — Reel Factory (apps/reel-factory)
+
+on:
+  pull_request:
+    paths:
+      - "apps/reel-factory/**"
+      - "schemas/ceh-*.json"
+      - "schemas/video-factory-*.json"
+      - ".github/workflows/ci-reel-factory.yml"
+  push:
+    branches: [main]
+    paths:
+      - "apps/reel-factory/**"
+      - "schemas/ceh-*.json"
+      - "schemas/video-factory-*.json"
+
+permissions:
+  contents: read
+
+jobs:
+  reel-factory-backend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg for real media render/QA tests
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Run Reel Factory pytest suite
+        working-directory: apps/reel-factory
+        run: |
+          uv sync
+          uv run pytest -v
+
+  reel-factory-frontend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build Creator Studio frontend
+        working-directory: apps/reel-factory/frontend
+        run: |
+          npm ci
+          npm run build

@@ -1,0 +1,152 @@
+{
+  "batch": "batch-043",
+  "frames": [
+    {
+      "frame": "frame_000473.jpg",
+      "timestamp": "03:56.0",
+      "screen_type": "slide",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "07 / PART 03 \u00b7 ONE KEY VAULT",
+        "7 / 35",
+        "PART 03",
+        "One vault. Every key.",
+        "Connect your apps once. Every AI uses the tools you pay for.",
+        "REAL SCREEN FROM THE APP",
+        "Connections",
+        "Every model, agent and app you use, in one place. Connect what is missing and fix what needs attention.",
+        "25 of 36 connected",
+        "Missing or needs attention: 25 not connected yet. Demo connections are shown plugged in and nothing real is called.",
+        "See them at work in Mission control \u2192",
+        "All 36  Connected 25  Needs attention 0  Not connected 11",
+        "Services",
+        "Lovable \u2022 Connected",
+        "Connect apps / Apify, Instantly and more."
+      ],
+      "prompts_visible": "",
+      "description": "A presentation slide titled \"One vault. Every key.\" shows a stylized screenshot of a Connections screen with \"25 of 36 connected\", plus three explanatory cards on the right. A small talking-head video inset of a man in a white tank top sits in the lower left corner.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000483.jpg",
+      "timestamp": "04:01.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Connections, AI Agent OS",
+        "Not Secure  192.168.1.33:3230/connections",
+        "Connections",
+        "Every model, agent and app you use, in one place. Connect what is missing and fix what needs attention.",
+        "9 of 19 connected",
+        "Nothing needs attention, 10 not connected yet. Demo connections are shown plugged in and nothing real is called.",
+        "See them at work in Mission control \u2192",
+        "All 19  Connected 9  Needs attention 0  Not connected 10",
+        "Search, for example Claude",
+        "Model APIs",
+        "The model makers, by your own key.",
+        "3 of 7 connected",
+        "Grok Bot  Demo \u2014 Always on routines, browser jobs and research on X.",
+        "Claude  Demo \u2014 Writing, offers, sales prep and Claude Code builds.",
+        "Gemini  Demo \u2014 Reading long documents, video and deep research."
+      ],
+      "prompts_visible": "",
+      "description": "The full browser window of the AI Agent OS Connections page is shown with the left sidebar of sections and the Model APIs list, the position bar reading 9 of 19 connected. A small talking-head inset of the presenter remains in the lower left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000495.jpg",
+      "timestamp": "04:07.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Not Secure  192.168.1.33:3230/connections",
+        "Connections",
+        "Model APIs",
+        "The model makers, by your own key.",
+        "3 of 7 connected",
+        "xAI API  Not connected \u2014 Grok models with a direct reply, for quick asks and research on X.",
+        "OpenAI  Not connected \u2014 Image models for Thumbnail Studio, as a second choice after xAI.",
+        "OpenRouter  Not connected \u2014 One key for many models, for the member who already pays there.",
+        "Meta Muse  Not connected \u2014 Muse Spark through the Meta Model API, for short text answers.",
+        "Your agents",
+        "The agents you built here and your Brain skills.",
+        "1 of 1 connected",
+        "test botshould it be an option to add th  Demo",
+        "Manage",
+        "Services"
+      ],
+      "prompts_visible": "",
+      "description": "The Connections page has scrolled down so the lower half of the Model APIs list and the start of the \"Your agents\" section are visible. Row actions show Manage for connected items and Connect for unconnected ones.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000498.jpg",
+      "timestamp": "04:08.5",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Connections, AI Agent OS",
+        "Not Secure  192.168.1.33:3230/connections",
+        "All 19  Connected 9  Needs attention 0  Not connected 10",
+        "Ask Gemini",
+        "Light  Dark"
+      ],
+      "prompts_visible": "",
+      "description": "The browser frame and filter bar are visible but the page body below the filters is blank white while it reloads, and a text cursor sits in the empty area. The talking-head inset stays in the lower left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000499.jpg",
+      "timestamp": "04:09.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Connections",
+        "Model APIs",
+        "The model makers, by your own key.",
+        "3 of 7 connected",
+        "Grok Bot  Demo",
+        "Claude  Demo",
+        "Gemini  Demo",
+        "Checked 1 hour ago / No tasks in the last day  Manage",
+        "xAI API  Not connected",
+        "OpenAI  Not connected",
+        "OpenRouter  Not connected",
+        "Meta Muse  Not connected",
+        "Your agents",
+        "1 of 1 connected",
+        "Services  4 of 10 connected"
+      ],
+      "prompts_visible": "",
+      "description": "The Model APIs list is rendered again after the reload, showing connected demo models with Manage buttons and unconnected providers with Connect buttons. The \"Your agents\" and Services section headers appear at the bottom.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000506.jpg",
+      "timestamp": "04:12.5",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Connections",
+        "Services",
+        "The apps your agents reach out to.",
+        "4 of 10 connected",
+        "Apify  Demo \u2014 Reads public pages for research and leads.",
+        "Instantly  Demo \u2014 Email sending and warmup.",
+        "Whop  Demo \u2014 Sell your product and get paid.",
+        "Nano Banana  Demo \u2014 The Gemini image model. Makes and edits pictures. Uses your Gemini key.",
+        "AI Ark  Not connected \u2014 Finds checked emails for the people you picked.",
+        "Spaceship  Not connected \u2014 Domains for your sending inboxes.",
+        "ScaledMail  Not connected \u2014 Inboxes for your outreach.",
+        "Higgsfield  Not connected \u2014 AI photos and video.",
+        "Clay  Not connected \u2014 Find and enrich leads.",
+        "Set up by your admin"
+      ],
+      "prompts_visible": "",
+      "description": "The Connections page is scrolled to the Services section, listing connected demo apps such as Apify, Instantly, Whop and Nano Banana with Manage buttons, followed by unconnected apps with Connect buttons. The presenter inset shows him gesturing with one hand.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 6498
+}

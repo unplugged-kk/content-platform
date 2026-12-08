@@ -1,0 +1,136 @@
+{
+  "batch": "batch-253",
+  "frames": [
+    {
+      "frame": "frame_001935.jpg",
+      "timestamp": "16:07.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "Ask Gemini",
+        "Not Secure 192.168.1.33:3230/suite",
+        "Ask anything, or search 99 tools",
+        "DIGITAL PRODUCT",
+        "Ebook",
+        "Build it",
+        "Find buyers & send",
+        "Launch",
+        "AI SIDE HUSTLES",
+        "Sell the full photo pack",
+        "The free photo opens the door. The pack is the product.",
+        "Demo this step",
+        "Make the store page in Launch Kit",
+        "Next: Make the Whop page",
+        "Costs $0 Time ~5 min"
+      ],
+      "prompts_visible": "",
+      "description": "A browser shows the AI Agent OS suite page for a Digital Product Suite, with the guide step 'AIRBNB PHOTOS - STEP 8 OF 11: SET YOUR PRICE' and three pricing options: free sample, Photo pack $49, and a Fiverr gig $5 to $20. A webcam inset of the presenter appears in the lower-left corner over the purple background.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001951.jpg",
+      "timestamp": "16:15.0",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "20 / PART 11 . TWO WAYS TO GET PAID",
+        "Two ways to get paid.",
+        "Sell a service",
+        "With the 100-Day Challenge.",
+        "Or",
+        "Pick one, or both.",
+        "Sell a product",
+        "With the Product Suite.",
+        "20 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "A dark purple title slide titled 'Two ways to get paid.' shows three numbered cards: one for selling a service with the 100-Day Challenge, an 'Or' card saying pick one or both, and a highlighted card for selling a product with the Product Suite. The presenter webcam is inset at bottom-left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001991.jpg",
+      "timestamp": "16:35.0",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "20 / PART 11 . TWO WAYS TO GET PAID",
+        "Two ways to get paid.",
+        "Sell a service",
+        "With the 100-Day Challenge.",
+        "Or",
+        "Pick one, or both.",
+        "Sell a product",
+        "With the Product Suite.",
+        "20 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "The same 'Two ways to get paid.' slide remains on screen, with the three cards unchanged and the third card outlined in orange. In the bottom-left webcam inset the presenter's hands are moving as he speaks.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001992.jpg",
+      "timestamp": "16:35.5",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "21 / PART 12 . PERSONAL BRAND",
+        "Personal brand pays.",
+        "22,000",
+        "YOUTUBE SUBSCRIBERS",
+        "Just crossed it.",
+        "$5,500",
+        "PAID BY GOOGLE",
+        "From YouTube.",
+        "So I am building a personal brand studio. Step 1: the AI Thumbnail Studio.",
+        "21 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "A slide titled 'Personal brand pays.' shows two large metric boxes: 22,000 YouTube subscribers with 'Just crossed it.' and $5,500 paid by Google from YouTube. A caption bar below reads 'So I am building a personal brand studio. Step 1: the AI Thumbnail Studio.'",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002032.jpg",
+      "timestamp": "16:55.5",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "21 / PART 12 . PERSONAL BRAND",
+        "Personal brand pays.",
+        "22,000",
+        "YOUTUBE SUBSCRIBERS",
+        "Just crossed it.",
+        "$5,500",
+        "PAID BY GOOGLE",
+        "From YouTube.",
+        "So I am building a personal brand studio. Step 1: the AI Thumbnail Studio.",
+        "21 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "The 'Personal brand pays.' slide with the 22,000 subscribers and $5,500 figures stays on screen. In the webcam inset the presenter has his hands pressed together while speaking.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002072.jpg",
+      "timestamp": "17:15.5",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "21 / PART 12 . PERSONAL BRAND",
+        "Personal brand pays.",
+        "22,000",
+        "YOUTUBE SUBSCRIBERS",
+        "Just crossed it.",
+        "$5,500",
+        "PAID BY GOOGLE",
+        "From YouTube.",
+        "So I am building a personal brand studio. Step 1: the AI Thumbnail Studio.",
+        "21 / 35"
+      ],
+      "prompts_visible": "",
+      "description": "The same 'Personal brand pays.' slide is still displayed with the two metric boxes and the caption bar about the AI Thumbnail Studio. The presenter in the bottom-left inset continues talking with his hands raised.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 4676
+}

@@ -1,0 +1,48 @@
+{
+  "slide_number": "34 / 36",
+  "section": "34 / PART 18 \u00b7 THE PROMPT",
+  "heading": "The full prompt.",
+  "subheading": "",
+  "lines": [
+    "THE FULL PROMPT \u00b7 PASTE INTO CLAUDE CODE OR CODEX",
+    "ONE PROMPT \u00b7 SCROLL FOR ALL OF IT",
+    "orange for anything waiting on the member, red for errors only. No green anywhere except a small Connected dot. Real brand logos for every engine and service, all the same size in the same tile, never redrawn, never recoloured. Self hosted fonts, tabular numbers on stats. One signature motion moment, and reduced motion turns it off.",
+    "Every empty screen says what to do next. Every button says what it does.",
+    "STEP 6: THE LOGIN AND THE MEMBER GATE",
+    "The only way in is the member's Skool email. No sign up form, no passwords. Email a 6 digit code and a one time link that expire fast and burn on use. Unknown emails get the same neutral message, so the form cannot be used to check who is a member.",
+    "Access follows membership. Listen to the community's webhooks (new member, cancelling, card declined, fully churned), check every signature and ignore repeats. Cancelling keeps access until the paid period ends. A declined card keeps access until the last retry plus a day. Fully churned means out at once: sessions and keys are deleted, work is kept for a short grace period in case they rejoin, and they get a kind \"your access ended, here is how to rejoin\" email (drafted, sent only once the send lock is lifted).",
+    "Backstop: a scheduled reconcile against the real member list. Never remove anyone after one miss. Stop and alert me if one run would remove more than a small share of members, or if the list comes back empty or the totals do not match. Every page and API route checks the session and the member row again on the server, at most a minute old. Admin pages also need the admin role.",
+    "STEP 7: ENGINES AND AUTO ROUTING",
+    "Four engines in a typed catalog: Grok Bot, Claude, Gemini, Codex, with room to add more. Each has its real logo, what it is best at in plain words and a connect recipe. One adapter interface, so every engine streams the same way.",
+    "One ask box on the Hub. Auto reads the job, picks the best engine, says why in one line, asks when two engines are",
+    "Plan first. Tests before every save.",
+    "Fake data only. Never push."
+  ],
+  "cards": [
+    {
+      "name": "PLAN",
+      "role": ""
+    },
+    {
+      "name": "ENGINES",
+      "role": ""
+    },
+    {
+      "name": "VAULT",
+      "role": ""
+    },
+    {
+      "name": "BRAIN",
+      "role": ""
+    },
+    {
+      "name": "LOOP",
+      "role": ""
+    }
+  ],
+  "footer": "COPY THE FULL PROMPT",
+  "confidence": "high",
+  "frame": "frames/frame_002806.jpg",
+  "timestamp": "23:22.5",
+  "ocr_number_line": "34 / 36"
+}

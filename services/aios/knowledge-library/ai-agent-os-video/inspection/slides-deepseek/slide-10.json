@@ -1,0 +1,36 @@
+{
+  "slide_number": "10 / 35",
+  "section": "10 / PART 04 \u00b7 WHO CONTROLS WHO",
+  "heading": "One agent runs the rest.",
+  "subheading": "",
+  "lines": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "The goal: agents that copy themselves when the work grows."
+  ],
+  "cards": [
+    {
+      "name": "Grok Bot",
+      "role": "The boss. Great, but costly."
+    },
+    {
+      "name": "Hermes",
+      "role": "Runs the team."
+    },
+    {
+      "name": "Fable",
+      "role": "Writes the code."
+    },
+    {
+      "name": "AI Agent OS",
+      "role": "Now all in one place."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_000860.jpg",
+  "timestamp": "07:09.5",
+  "ocr_number_line": "10 / 35"
+}

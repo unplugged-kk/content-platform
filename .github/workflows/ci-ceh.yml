@@ -1,0 +1,32 @@
+name: CI — CEH (apps/ceh)
+
+on:
+  pull_request:
+    paths:
+      - "apps/ceh/**"
+      - "schemas/ceh-*.json"
+      - ".github/workflows/ci-ceh.yml"
+  push:
+    branches: [main]
+    paths:
+      - "apps/ceh/**"
+      - "schemas/ceh-*.json"
+
+permissions:
+  contents: read
+
+jobs:
+  ceh-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run CEH pytest suite
+        working-directory: apps/ceh
+        run: |
+          uv sync
+          uv run pytest -q

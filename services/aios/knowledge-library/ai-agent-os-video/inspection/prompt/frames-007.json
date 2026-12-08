@@ -1,0 +1,120 @@
+{
+  "frames": [
+    {
+      "timestamp": "23:26.0",
+      "path": "frames/frame_002813.jpg",
+      "result": {
+        "lines": [
+          "STEP 19: THE 8 GATES",
+          "Before every commit run all of these and stop on the first failure: typecheck, lint with zero warnings, unit tests, a",
+          "copy check (no em or en dashes, credits not the other word, no years, banned names), a scope check (only files this",
+          "step should touch), a no green check on every painted colour in both themes, a secret scan and the browser tests.",
+          "STEP 20: THE BUILD LOOP",
+          "After the milestones, run loops until I say stop. Each loop: a harsh QA pass over every screen at desktop and phone",
+          "sizes, light and dark, as member and admin; a QA report with a numbered defect list, ranked P0, P1, P2; then fix one",
+          "thing at a time, highest first, and rerun every gate. If a fix fails twice, revert it and flag it for me. One engine",
+          "edits the tree at a time. End each loop with a scorecard that proves it is better than the last; a regression becomes",
+          "the next P0.",
+          "Stop when two loops in a row are green with nothing open, when you hit my deadline, or the moment something needs my",
+          "yes.",
+          "ACCEPTANCE CRITERIA",
+          "Done means: one command starts it with fake data; a test member can sign in with a code, gets removed on churn and",
+          "loses access on the next request; all four engines stream through Auto with a reason shown; a key is pasted once and",
+          "only its last 4 ever show; agents move in Bot City and the Board live; the Brain is read before a run and written",
+          "after; every tool runs from its own page; the Suite, the Challenge, Thumbnail Studio and Subscriptions all work inside",
+          "the same look; nothing sends or spends without an approval; all 8 gates pass; the attack suite passes; every screen",
+          "looks right in both themes with no overflow; and the scorecard says what still needs work."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:26.5",
+      "path": "frames/frame_002814.jpg",
+      "result": {
+        "lines": [
+          "STEP 19: THE 8 GATES",
+          "Before every commit run all of these and stop on the first failure: typecheck, lint with zero warnings, unit tests, a",
+          "copy check (no em or en dashes, credits not the other word, no years, banned names), a scope check (only files this",
+          "step should touch), a no green check on every painted colour in both themes, a secret scan and the browser tests.",
+          "STEP 20: THE BUILD LOOP",
+          "After the milestones, run loops until I say stop. Each loop: a harsh QA pass over every screen at desktop and phone",
+          "sizes, light and dark, as member and admin; a QA report with a numbered defect list, ranked P0, P1, P2; then fix one",
+          "thing at a time, highest first, and rerun every gate. If a fix fails twice, revert it and flag it for me. One engine",
+          "edits the tree at a time. End each loop with a scorecard that proves it is better than the last; a regression becomes",
+          "the next P0.",
+          "Stop when two loops in a row are green with nothing open, when you hit my deadline, or the moment something needs my",
+          "yes.",
+          "ACCEPTANCE CRITERIA",
+          "Done means: one command starts it with fake data; a test member can sign in with a code, gets removed on churn and",
+          "loses access on the next request; all four engines stream through Auto with a reason shown; a key is pasted once and",
+          "only its last 4 ever show; agents move in Bot City and the Board live; the Brain is read before a run and written",
+          "after; every tool runs from its own page; the Suite, the Challenge, Thumbnail Studio and Subscriptions all work inside",
+          "the same look; nothing sends or spends without an approval; all 8 gates pass; the attack suite passes; every screen",
+          "looks right in both themes with no overflow; and the scorecard says what still needs work."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:27.0",
+      "path": "frames/frame_002815.jpg",
+      "result": {
+        "lines": [
+          "tools, engines and pages. Each tool has its own page: pick an engine, run it, see recent runs, save the result. A tool",
+          "can be switched off in the database without a code change, and the app never breaks when one is missing. Skills can be",
+          "downloaded. Full systems run inside the app instead.",
+          "STEP 12: DIGITAL PRODUCT SUITE",
+          "Build it, find buyers, launch: rebuilt natively inside the app with the same shell, look, key vault and approval queue.",
+          "No app inside an app, no iframes. A spend cap per project. Every outreach or publish step lands in Approvals first.",
+          "STEP 13: THE 100 DAY CHALLENGE",
+          "A day counter from the member's start date, a daily outreach log by channel with 100 a day as the minimum, streaks, a",
+          "100 day grid, replies and calls booked, and short coaching: do it by hand first, let the engines do the heavy lifting,",
+          "automate once it works. No guarantee language.",
+          "STEP 14: THUMBNAIL STUDIO",
+          "Real images with the member's own image key: generate, remix, edit an area, upscale, clone a style, upload their face",
+          "photos, test and compare. 1280x720 output, title overlay, full history, download. Show the cost in credits under the",
+          "button before every render. Clear errors, no silent fails. Ready tools are marked ready, the rest are marked coming",
+          "soon.",
+          "STEP 15: SUBSCRIPTIONS, RUNS AND MISSION CONTROL",
+          "Subscriptions adds up every AI and app the member pays for each month and flags overlap. Runs lists every job with its",
+          "steps, engine, credits used and result. Mission control is the one glance view: engines plugged in, agents at work,",
+          "approvals waiting, runs today and anything that needs attention."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:27.5",
+      "path": "frames/frame_002816.jpg",
+      "result": {
+        "lines": [
+          "ROLE AND OPERATING RULES",
+          "You are my lead engineer, designer and QA lead in one. Build me a members only AI Agent OS: one private web app where a",
+          "member plugs in the AIs they already pay for (Grok Bot, Claude, Gemini and Codex), shares one Brain between all of them",
+          "and runs every tool, agent and money system from one screen. You own the code. I own every decision that sends, posts,",
+          "publishes, deploys or spends.",
+          "Work rules: small steps, one local commit per working step, never push, never deploy, never spend without my written",
+          "yes. Fake data only: every person is invented and every email ends in @example.test. Plain words a 10 year old can read",
+          "on every screen. Tell me the truth about what really works and what is still a stand in. If you are unsure, ask one",
+          "short question, then keep going on everything that does not depend on the answer.",
+          "STEP 1: CHECK WHAT ALREADY EXISTS",
+          "Before you build anything, look for it. Search this folder, my old projects and well known open source starters for a",
+          "piece that already does the job. Reuse, adapt or wrap it. Only build from scratch when nothing fits, and write one line",
+          "saying what you checked and why you built it new.",
+          "Never throw away a screen I said I like. Fix the flaw I named, keep the rest.",
+          "STEP 2: PLAN FIRST",
+          "Read this whole prompt twice. Then write PLAN.md with: the stack and why, the architecture as a simple diagram, the",
+          "data model, the design system, every screen with its one key idea, the security model, the hosting plan and numbered",
+          "milestones. Write a SCORECARD.md that scores each module from 1 to 10 against this prompt. Show me the plan and wait",
+          "for my yes before you write app code."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    }
+  ]
+}

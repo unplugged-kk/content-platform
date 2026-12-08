@@ -1,0 +1,38 @@
+{
+  "slide_number": "31 / 35",
+  "section": "31 / PART 17 \u00b7 LOCKED DOWN",
+  "heading": "Locked down.",
+  "subheading": "Built and tested. Going live next.",
+  "lines": [],
+  "cards": [
+    {
+      "name": "Keys sealed",
+      "role": "AES 256, per member."
+    },
+    {
+      "name": "Only 4 show",
+      "role": "The last 4 characters."
+    },
+    {
+      "name": "Row level security",
+      "role": "You only see your rows."
+    },
+    {
+      "name": "Strict headers",
+      "role": "Blocks framing and bad scripts."
+    },
+    {
+      "name": "Server confirm",
+      "role": "Big actions checked twice."
+    },
+    {
+      "name": "The master key",
+      "role": "An encrypted Vercel secret."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_002635.jpg",
+  "timestamp": "21:57.0",
+  "ocr_number_line": "31 / 35"
+}

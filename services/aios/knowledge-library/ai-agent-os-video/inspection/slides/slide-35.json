@@ -1,0 +1,36 @@
+{
+  "slide_number": "35 / 36",
+  "section": "35 / GET IT",
+  "heading": "The most powerful tool I've ever released.",
+  "subheading": "",
+  "lines": [
+    "$39",
+    "a month",
+    "BLACK FRIDAY SALE",
+    "skool.com/aisystems",
+    "Free for AI Systems Society members."
+  ],
+  "cards": [
+    {
+      "name": "Enter your email",
+      "role": "Your Skool email."
+    },
+    {
+      "name": "Get a code",
+      "role": "By email."
+    },
+    {
+      "name": "Log in",
+      "role": "Access everything."
+    },
+    {
+      "name": "Auto updates",
+      "role": "Pushed to you."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_002867.jpg",
+  "timestamp": "23:53.0",
+  "ocr_number_line": "35 / 36"
+}

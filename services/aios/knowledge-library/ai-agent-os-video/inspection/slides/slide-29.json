@@ -1,0 +1,38 @@
+{
+  "slide_number": "29 / 35",
+  "section": "29 / PART 17 \u00b7 THE STACK",
+  "heading": "The open source base.",
+  "subheading": "",
+  "lines": [],
+  "cards": [
+    {
+      "name": "Next.js",
+      "role": "The app."
+    },
+    {
+      "name": "React",
+      "role": "The screens."
+    },
+    {
+      "name": "TypeScript",
+      "role": "Strict mode."
+    },
+    {
+      "name": "Tailwind CSS",
+      "role": "The styling."
+    },
+    {
+      "name": "shadcn/ui",
+      "role": "Free dashboard starter."
+    },
+    {
+      "name": "Drizzle",
+      "role": "Talks to the database."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_002574.jpg",
+  "timestamp": "21:26.5",
+  "ocr_number_line": "29 / 35"
+}

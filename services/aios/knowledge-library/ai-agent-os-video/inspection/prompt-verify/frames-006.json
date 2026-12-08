@@ -1,0 +1,132 @@
+{
+  "frames": [
+    {
+      "timestamp": "23:24.0",
+      "path": "frames/frame_002809.jpg",
+      "result": {
+        "lines": [
+          "out everywhere.",
+          "",
+          "STEP 17: SECURITY",
+          "Row level security forced on every member table, so a member can only ever read their own rows, even if a query forgets",
+          "the filter. Sealed keys as in step 8. Rate limits on sign in, codes and every expensive route. A strict content",
+          "security policy and headers that block framing and unknown scripts. Sessions re checked on every request. Confirm codes",
+          "for spend. Error reports scrub keys and emails before they leave the server. A secret scan runs before every commit.",
+          "Then attack your own app: write an attack suite (other members' rows, replayed webhooks, forged sessions, script",
+          "injection, brute force codes) and keep it in the tests.",
+          "",
+          "STEP 18: HOSTING",
+          "Host on Vercel with Postgres on Neon, sign in emails through Resend, rate limits on Upstash Redis and errors on Sentry.",
+          "Scheduled jobs for the reconcile and the clean up. Keep the master key as an encrypted secret. Preview first,",
+          "production only with my yes. A real send lock stays on until I lift it. Every update ships to every member at once,",
+          "nothing to download.",
+          "",
+          "STEP 19: THE 8 GATES",
+          "Before every commit run all of these and stop on the first failure: typecheck, lint with zero warnings, unit tests, a",
+          "copy check (no em or en dashes, credits not the other word, no years, banned names), a scope check (only files this",
+          "step should touch), a no green check on every painted colour in both themes, a secret scan and the browser tests.",
+          "",
+          "STEP 20: THE BUILD LOOP",
+          "After the milestones, run loops until I say stop. Each loop: a harsh QA pass over every screen at desktop and phone"
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:24.5",
+      "path": "frames/frame_002810.jpg",
+      "result": {
+        "lines": [
+          "Scheduled jobs for the reconcile and the clean up. Keep the master key as an encrypted secret. Preview first,",
+          "production only with my yes. A real send lock stays on until I lift it. Every update ships to every member at once,",
+          "nothing to download.",
+          "",
+          "STEP 19: THE 8 GATES",
+          "Before every commit run all of these and stop on the first failure: typecheck, lint with zero warnings, unit tests, a",
+          "copy check (no em or en dashes, credits not the other word, no years, banned names), a scope check (only files this",
+          "step should touch), a no green check on every painted colour in both themes, a secret scan and the browser tests.",
+          "",
+          "STEP 20: THE BUILD LOOP",
+          "After the milestones, run loops until I say stop. Each loop: a harsh QA pass over every screen at desktop and phone",
+          "sizes, light and dark, as member and admin; a QA report with a numbered defect list, ranked P0, P1, P2; then fix one",
+          "thing at a time, highest first, and rerun every gate. If a fix fails twice, revert it and flag it for me. One engine",
+          "edits the tree at a time. End each loop with a scorecard that proves it is better than the last; a regression becomes",
+          "the next P0.",
+          "Stop when two loops in a row are green with nothing open, when you hit my deadline, or the moment something needs my",
+          "yes.",
+          "",
+          "ACCEPTANCE CRITERIA",
+          "Done means: one command starts it with fake data; a test member can sign in with a code, gets removed on churn and",
+          "loses access on the next request; all four engines stream through Auto with a reason shown; a key is pasted once and",
+          "only its last 4 ever show; agents move in Bot City and the Board live; the Brain is read before a run and written",
+          "after; every tool runs from its own page; the Suite, the Challenge, Thumbnail Studio and Subscriptions all work inside"
+        ],
+        "partial_first_line": true,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:25.0",
+      "path": "frames/frame_002811.jpg",
+      "result": {
+        "lines": [
+          "STEP 19: THE 8 GATES",
+          "Before every commit run all of these and stop on the first failure: typecheck, lint with zero warnings, unit tests, a",
+          "copy check (no em or en dashes, credits not the other word, no years, banned names), a scope check (only files this",
+          "step should touch), a no green check on every painted colour in both themes, a secret scan and the browser tests.",
+          "",
+          "STEP 20: THE BUILD LOOP",
+          "After the milestones, run loops until I say stop. Each loop: a harsh QA pass over every screen at desktop and phone",
+          "sizes, light and dark, as member and admin; a QA report with a numbered defect list, ranked P0, P1, P2; then fix one",
+          "thing at a time, highest first, and rerun every gate. If a fix fails twice, revert it and flag it for me. One engine",
+          "edits the tree at a time. End each loop with a scorecard that proves it is better than the last; a regression becomes",
+          "the next P0.",
+          "Stop when two loops in a row are green with nothing open, when you hit my deadline, or the moment something needs my",
+          "yes.",
+          "",
+          "ACCEPTANCE CRITERIA",
+          "Done means: one command starts it with fake data; a test member can sign in with a code, gets removed on churn and",
+          "loses access on the next request; all four engines stream through Auto with a reason shown; a key is pasted once and",
+          "only its last 4 ever show; agents move in Bot City and the Board live; the Brain is read before a run and written",
+          "after; every tool runs from its own page; the Suite, the Challenge, Thumbnail Studio and Subscriptions all work inside",
+          "the same look; nothing sends or spends without an approval; all 8 gates pass; the attack suite passes; every screen",
+          "looks right in both themes with no overflow; and the scorecard says what still needs work."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    },
+    {
+      "timestamp": "23:25.5",
+      "path": "frames/frame_002812.jpg",
+      "result": {
+        "lines": [
+          "STEP 19: THE 8 GATES",
+          "Before every commit run all of these and stop on the first failure: typecheck, lint with zero warnings, unit tests, a",
+          "copy check (no em or en dashes, credits not the other word, no years, banned names), a scope check (only files this",
+          "step should touch), a no green check on every painted colour in both themes, a secret scan and the browser tests.",
+          "",
+          "STEP 20: THE BUILD LOOP",
+          "After the milestones, run loops until I say stop. Each loop: a harsh QA pass over every screen at desktop and phone",
+          "sizes, light and dark, as member and admin; a QA report with a numbered defect list, ranked P0, P1, P2; then fix one",
+          "thing at a time, highest first, and rerun every gate. If a fix fails twice, revert it and flag it for me. One engine",
+          "edits the tree at a time. End each loop with a scorecard that proves it is better than the last; a regression becomes",
+          "the next P0.",
+          "Stop when two loops in a row are green with nothing open, when you hit my deadline, or the moment something needs my",
+          "yes.",
+          "",
+          "ACCEPTANCE CRITERIA",
+          "Done means: one command starts it with fake data; a test member can sign in with a code, gets removed on churn and",
+          "loses access on the next request; all four engines stream through Auto with a reason shown; a key is pasted once and",
+          "only its last 4 ever show; agents move in Bot City and the Board live; the Brain is read before a run and written",
+          "after; every tool runs from its own page; the Suite, the Challenge, Thumbnail Studio and Subscriptions all work inside",
+          "the same look; nothing sends or spends without an approval; all 8 gates pass; the attack suite passes; every screen",
+          "looks right in both themes with no overflow; and the scorecard says what still needs work."
+        ],
+        "partial_first_line": false,
+        "partial_last_line": false
+      }
+    }
+  ]
+}

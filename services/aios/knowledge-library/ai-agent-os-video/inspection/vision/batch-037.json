@@ -1,0 +1,153 @@
+{
+  "batch": "batch-037",
+  "frames": [
+    {
+      "frame": "frame_000406.jpg",
+      "timestamp": "03:22.5",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "AI Agent OS",
+        "Hub",
+        "Mission control",
+        "Needs your OK",
+        "Waiting for your OK. Nothing has gone out.",
+        "Your ask",
+        "send an email to my VA saying your invoice is paid",
+        "Grok Bot",
+        "Claude  Claude Sonnet  100",
+        "Gemini",
+        "Codex",
+        "Read your ask and pick the angle",
+        "Write the first draft",
+        "This needs your OK  Email draft from your ask",
+        "Approve"
+      ],
+      "prompts_visible": "send an email to my VA saying your invoice is paid",
+      "description": "A browser window shows the AI Agent OS Hub page with a routing diagram from the ask box to four engine cards and an email draft card awaiting approval. A talking-head inset of a man in a white tank top sits at the lower left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000409.jpg",
+      "timestamp": "03:24.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "AI Agent OS",
+        "Mission control",
+        "Needs your OK",
+        "Waiting for your OK. Nothing has gone out.",
+        "Your ask",
+        "send an email to my VA saying your invoice is paid",
+        "Grok Bot",
+        "Claude  Claude Sonnet  100",
+        "Gemini",
+        "Codex",
+        "Tighten the wording",
+        "This needs your OK  Email draft from your ask",
+        "Hi there,",
+        "Approve",
+        "Reject"
+      ],
+      "prompts_visible": "send an email to my VA saying your invoice is paid",
+      "description": "The same AI Agent OS Hub page is shown with the email draft card expanded, displaying the greeting line and the Approve and Reject buttons. The talking-head inset of the presenter remains at the left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000411.jpg",
+      "timestamp": "03:25.0",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "AI Agent OS",
+        "Mission control",
+        "Needs your OK",
+        "Waiting for your OK. Nothing has gone out.",
+        "Your ask",
+        "send an email to my VA saying your invoice is paid",
+        "Grok Bot",
+        "Claude  Claude Sonnet  100",
+        "Gemini",
+        "Codex",
+        "Read your ask and pick the angle",
+        "This needs your OK  Email draft from your ask",
+        "Hi there,",
+        "Approve",
+        "Reject"
+      ],
+      "prompts_visible": "send an email to my VA saying your invoice is paid",
+      "description": "Nearly identical view of the AI Agent OS Hub, with the multi-step trace and the pending email draft card visible in the right column. The presenter inset stays in the lower left corner.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000415.jpg",
+      "timestamp": "03:27.0",
+      "screen_type": "slide",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "05 / PART 02 \u00b7 THE HUB",
+        "PART 02",
+        "One box. Every AI.",
+        "Plug in Grok Bot, Claude, Gemini and Codex. Ask once.",
+        "REAL SCREEN FROM THE APP",
+        "5 / 35",
+        "Welcome back, Riley",
+        "Ask AI Agent OS",
+        "Four engines",
+        "Grok Bot, Claude, Gemini, Codex.",
+        "One ask box",
+        "On the Hub.",
+        "Plug in once",
+        "Your own accounts.",
+        "4 drafts wait for you"
+      ],
+      "prompts_visible": "",
+      "description": "A dark slide titled One box. Every AI. shows an embedded screenshot of the Hub ask box and engine wiring, with three labeled feature cards on the right. The presenter inset is at the lower left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_000432.jpg",
+      "timestamp": "03:35.5",
+      "screen_type": "slide",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "06 / PART 02 \u00b7 AUTO ROUTING",
+        "PART 02",
+        "6 / 35",
+        "It picks the right AI.",
+        "Type the job. Auto sends it to the best engine and says why."
+      ],
+      "prompts_visible": "",
+      "description": "A dark transition slide with faint centered headline text about automatic routing sits mostly empty, with the presenter inset at the lower left. The section label reads 06 / PART 02 \u00b7 AUTO ROUTING.",
+      "confidence": "medium"
+    },
+    {
+      "frame": "frame_000433.jpg",
+      "timestamp": "03:36.0",
+      "screen_type": "slide",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "07 / PART 03 \u00b7 ONE KEY VAULT",
+        "PART 03",
+        "One vault. Every key.",
+        "Connect your apps once. Every AI uses the tools you pay for.",
+        "REAL SCREEN FROM THE APP",
+        "7 / 35",
+        "Connections",
+        "25 of 36 connected",
+        "All 36  Connected 25  Needs attention 0  Not connected 11",
+        "Services",
+        "Lovable  Connected",
+        "Connect apps",
+        "Keys in one place",
+        "Keys stay hidden",
+        "Apify, Instantly and more."
+      ],
+      "prompts_visible": "",
+      "description": "A dark slide titled One vault. Every key. shows an embedded Connections screenshot listing 25 of 36 connected services including Lovable. Three labeled cards on the right describe connecting apps and hiding keys, and the presenter inset is at the lower left.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 5361
+}

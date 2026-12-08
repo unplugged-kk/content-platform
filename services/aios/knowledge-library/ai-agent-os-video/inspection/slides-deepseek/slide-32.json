@@ -1,0 +1,30 @@
+{
+  "slide_number": "32 / 35",
+  "section": "32 / PART 17 \u00b7 ATTACK TESTS",
+  "heading": "I attacked my own app.",
+  "subheading": "",
+  "lines": [
+    "SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED",
+    "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+    "box /workspace/society-os (security-hardening) $ pnpm exec playwright test e2e/attack.spec.ts",
+    "Running 11 tests using 1 worker",
+    "\u2713  1 e2e/attack.spec.ts:26:5 \u203a IDOR: one member cannot read, cancel or approve another member's jobs, runs, keys or files (7.7s)",
+    "\u2713  2 e2e/attack.spec.ts:52:5 \u203a brute force: wrong codes lock the email for a day, and sign-in requests are capped per address (1.7s)",
+    "\u2713  3 e2e/attack.spec.ts:89:5 \u203a CSRF: writes from another site, without an Origin, or marked cross-site are refused; the cookie is strict (1.3s)",
+    "\u2713  4 e2e/attack.spec.ts:110:5 \u203a XSS: strict CSP on every page, inline script is blocked, and payloads are never run (13.8s)",
+    "\u2713  5 e2e/attack.spec.ts:165:5 \u203a SSRF: the server never fetches internal, private or non allowlisted addresses (1.4s)",
+    "\u2713  6 e2e/attack.spec.ts:180:5 \u203a paid steps: the old browser header no longer confirms, and a token works once, for one call, for one member (2.6s)",
+    "\u2713  7 e2e/attack.spec.ts:216:5 \u203a kill switch: when an admin locks keys, no key is used anywhere until unlocked (2.7s)",
+    "\u2713  8 e2e/attack.spec.ts:235:5 \u203a key leakage: no response, job row, audit row or server log ever holds a saved key (2.5s)",
+    "\u2713  9 e2e/attack.spec.ts:268:5 \u203a admin escalation: marking yourself admin in the database is not enough without the allowlist (2.8s)",
+    "\u2713 10 e2e/attack.spec.ts:281:5 \u203a session: sign out ends the session on the server, and a stolen old cookie stops working (1.1s)",
+    "\u2713 11 e2e/attack.spec.ts:293:5 \u203a security.txt is hidden until a contact is configured, and sign-in pages still carry the headers (150ms)",
+    "11 passed (39.2s)"
+  ],
+  "cards": [],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_002724.jpg",
+  "timestamp": "22:41.5",
+  "ocr_number_line": "32 / 35"
+}

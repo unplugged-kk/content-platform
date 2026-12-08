@@ -1,0 +1,152 @@
+{
+  "batch": "batch-187",
+  "frames": [
+    {
+      "frame": "frame_001569.jpg",
+      "timestamp": "13:04.0",
+      "screen_type": "browser",
+      "app_guess": "Skool",
+      "ui_strings": [
+        "Every repeated task in your business is a hidden asset waiting to be documented. Once you capture the process, AI can help you improve it, speed it up, and make it more consistent. Solo-preneurs gain",
+        "3 2 Last comment 5d ago",
+        "Asim Siddique",
+        "1. Don't Scale Chaos, clear the frictions",
+        "Before you automate, simplify. A messy process with AI on top is still a messy process, just moving faster. Solo-preneurs win when they make the path clear, then let AI handle the repeatable parts. Clean",
+        "2 0",
+        "Sam Jak",
+        "Kicking off with a 35-location franchise network (and why we're starting with old...",
+        "Big win I'm grateful for, plus a question for the group. We're kicking off a new partnership with a franchise network that has 35 locations. Their goal is to add 10 to 20 new franchises a year and help",
+        "4 7 Last comment 8d ago",
+        "Small Wins Create Confidence",
+        "You do not need a perfect automation stack to start making progress. Pick one task, simplify it, and let AI help you make it faster or more consistent. Every small system you build proves that your business",
+        "Leaderboard (30-day)",
+        "1 Juda Glick +137"
+      ],
+      "prompts_visible": "",
+      "description": "A Skool community feed page in a browser with a sidebar of icons, post cards from members, and a Leaderboard (30-day) panel on the right. A small video of a man speaking into a microphone sits in the lower-left corner, with a skool.com URL shown at the bottom edge.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001570.jpg",
+      "timestamp": "13:04.5",
+      "screen_type": "browser",
+      "app_guess": "Skool",
+      "ui_strings": [
+        "2 0",
+        "Sam Jak",
+        "Kicking off with a 35-location franchise network (and why we're starting with old...",
+        "Big win I'm grateful for, plus a question for the group. We're kicking off a new partnership with a franchise network that has 35 locations. Their goal is to add 10 to 20 new franchises a year and help",
+        "4 7 Last comment 8d ago",
+        "Asim Siddique",
+        "Small Wins Create Confidence",
+        "You do not need a perfect automation stack to start making progress. Pick one task, simplify it, and let AI help you make it faster or more consistent. Every small system you build proves that your business",
+        "0 0",
+        "David Little",
+        "Grok Bot Calls For The Win",
+        "My TikTok shop account that Claude and I have built has become my own personal cash machine. It's now paying for all my subscriptions like Claude Max, Higgsfield, etc. Yesterday I logged into PayPal to",
+        "6 10 Last comment 11d ago",
+        "5 Luca B\u00e2rsan +50",
+        "See all leaderboards"
+      ],
+      "prompts_visible": "",
+      "description": "The same Skool feed scrolled down slightly, showing the Sam Jak post, the Small Wins Create Confidence post, and a new David Little post titled Grok Bot Calls For The Win. The leaderboard panel is now partially scrolled, and the speaker video overlay remains in the lower-left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001572.jpg",
+      "timestamp": "13:05.5",
+      "screen_type": "browser",
+      "app_guess": "Skool",
+      "ui_strings": [
+        "Kicking off with a 35-location franchise network (and why we're starting with old leads)",
+        "Big win I'm grateful for, plus a question for the group.",
+        "We're kicking off a new partnership with a franchise network that has 35 locations. Their goal is to add 10 to 20 new franchises a year and help every existing owner grow along the way.",
+        "My role is AI Growth Operator, and the plan runs in this order:",
+        "1. Lead reactivation. Go back to the people who already raised their hand and never got a real follow-up.",
+        "2. AI qualification and auto-booking. Every inquiry gets a fast answer, a few good question... See more",
+        "Liked 4",
+        "7 comments"
+      ],
+      "prompts_visible": "",
+      "description": "A post detail modal opens over a dimmed Skool feed, displaying the full text of Sam Jak's franchise network post with a numbered list and a Liked state. A loading spinner sits at the bottom of the modal while the background feed and speaker video stay visible.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001574.jpg",
+      "timestamp": "13:06.5",
+      "screen_type": "browser",
+      "app_guess": "Skool",
+      "ui_strings": [
+        "AI Systems Society",
+        "Search",
+        "Sam Jak",
+        "10d (edited)",
+        "Kicking off with a 35-location franchise network (and why we're starting with old leads)",
+        "My role is AI Growth Operator, and the plan runs in this order:",
+        "1. Lead reactivation. Go back to the people who already raised their hand and never got a real follow-up.",
+        "Liked 4",
+        "7 comments",
+        "Juda Glick \u00b7 10d",
+        "In my opinion, it's not about focusing on new leads versus old ones. It's about getting your word out there as much as you can. Some old leads go stale quickly or lose interest, especially if you let the conversation dry up, and they may lose confidence in you.",
+        "Others may have lost interest but could be sparked to reconnect.",
+        "I think you should focus on outreach, regardless of whether the leads are new or old. Put them all in one pot, see who responds, and go with it. Don't overthink it.",
+        "Reply"
+      ],
+      "prompts_visible": "",
+      "description": "The post modal is fully loaded with the AI Systems Society header, a close X, and the Sam Jak post plus a comment from Juda Glick below it. The page behind is dimmed and the speaker video overlay is still visible in the lower-left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001589.jpg",
+      "timestamp": "13:14.0",
+      "screen_type": "browser",
+      "app_guess": "Skool",
+      "ui_strings": [
+        "Community Introduction + Gifting Grok Bot Integration Guidebook ...",
+        "Greetings AI Systems Society, Im a Humanitarian futurist and ocean visionary advancing sustainable innovation and habitats upon the Oceans. Im into strategic",
+        "4 2 Last comment 21d ago",
+        "Tomas Pablo",
+        "First deal",
+        "Closed my first lead today. A monthly subscription for a Digital product! :)",
+        "15 8 Last comment 26d ago",
+        "Osman Farah",
+        "First client confirmed (free trial)",
+        "A coach has confirmed a two-week free trial starting 2 November. She's my first client of the challenge, and it's free for now, in return for honest feedback and, if it helped, a short review. It started with a short",
+        "9 12 Last comment 28d ago",
+        "Jen Ritchie",
+        "My bots started celebrating and congratulating each other...",
+        ".... while I was sitting away from the computer having a coffee! I had to share this! I had set a bench mark for my Grok bots to help get my community get over 5k MRR and not"
+      ],
+      "prompts_visible": "",
+      "description": "The Skool feed is scrolled to a different set of member posts about wins, including First deal, First client confirmed, and My bots started celebrating, with a thumbnail image on one post. The leaderboard panel is gone and the speaker video overlay remains in the lower-left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_001590.jpg",
+      "timestamp": "13:14.5",
+      "screen_type": "browser",
+      "app_guess": "Skool",
+      "ui_strings": [
+        "Tomas Pablo",
+        "Oct 10",
+        "First deal",
+        "Closed my first lead today. A monthly subscription for a Digital product! :)",
+        "15 8 Last comment 26d ago",
+        "Osman Farah",
+        "First client confirmed (free trial)",
+        "A coach has confirmed a two-week free trial starting 2 November. She's my first client of the challenge, and it's free for now, in return for honest feedback and, if it helped, a short review. It started with a short",
+        "9 12 Last comment 28d ago",
+        "Jen Ritchie",
+        "My bots started celebrating and congratulating each other...",
+        "7 11 Last comment Oct 28",
+        "Kamal Shahid",
+        "50% PRR before follow ups."
+      ],
+      "prompts_visible": "",
+      "description": "The feed scrolls slightly further, revealing the top of a Kamal Shahid post titled 50% PRR before follow ups with text mentioning a podcast playbook. The cursor sits over the Osman Farah post and the speaker video overlay is unchanged in the lower-left.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 7645
+}

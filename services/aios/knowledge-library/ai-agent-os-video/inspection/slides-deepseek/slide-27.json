@@ -1,0 +1,44 @@
+{
+  "slide_number": "27 / 35",
+  "section": "27 / PART 16 \u00b7 THE OLD WAY",
+  "heading": "The old way: a zip file.",
+  "subheading": "",
+  "lines": [
+    "1",
+    "A zip in Skool",
+    "The Product Suite.",
+    "2",
+    "A bug gets fixed",
+    "I repost it.",
+    "3",
+    "Everyone downloads",
+    "Again.",
+    "4",
+    "Feed your AI",
+    "All over again.",
+    "Now it is a live app. Fix it once, everyone gets it."
+  ],
+  "cards": [
+    {
+      "name": "A zip in Skool",
+      "role": "The Product Suite."
+    },
+    {
+      "name": "A bug gets fixed",
+      "role": "I repost it."
+    },
+    {
+      "name": "Everyone downloads",
+      "role": "Again."
+    },
+    {
+      "name": "Feed your AI",
+      "role": "All over again."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_002456.jpg",
+  "timestamp": "20:27.5",
+  "ocr_number_line": "27 / 35"
+}

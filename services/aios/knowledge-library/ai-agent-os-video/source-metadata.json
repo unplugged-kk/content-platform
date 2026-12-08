@@ -1,0 +1,40 @@
+{
+  "video_id": "ekrhVD8M9QE",
+  "url": "https://www.youtube.com/watch?v=ekrhVD8M9QE",
+  "title": "I Built The Ultimate AI Agent Operating System",
+  "channel": "Jordan Rafealov",
+  "channel_url": "https://www.youtube.com/channel/UCRgHu-iHp517vClgDe1IU0w",
+  "upload_date": "20261128",
+  "duration_seconds": 1550,
+  "source_file": "source/source.mp4",
+  "source_sha256": "6f74e396318e11ccc5fb0c28bc14b981151565cd52d983362d193a95284273c4",
+  "source_bytes": 246053014,
+  "container": "mp4 (av1 video + opus audio, merged by ffmpeg on 2026-11-29)",
+  "download": {
+    "tool": "yt-dlp (python module 2026.10.21) run as `python3 -m yt_dlp` because /usr/local/bin/yt-dlp 2026.3.17 is an x86_64 Cellar build that fails on arm64 (bad CPU type)",
+    "command": "python3 -m yt_dlp -f 'bv*[height<=1080]+ba/b[height<=1080]' --merge-output-format mp4 -o source.%(ext)s --write-info-json https://www.youtube.com/watch?v=ekrhVD8M9QE",
+    "warnings": [
+      "No JS runtime (deno) available: yt-dlp warned that some formats may be missing; 1920x1080 av1 was still obtained.",
+      "Impersonation target unavailable: yt-dlp warning only, download succeeded.",
+      "Translated 'en' caption track failed with HTTP 429; the original auto track 'en-orig' succeeded and is the one used."
+    ]
+  },
+  "transcript": {
+    "provider": "YouTube auto captions (en-orig)",
+    "raw_file": "source/source.en-orig.json3",
+    "converted_file": "transcript.md",
+    "caption_events": 683,
+    "human_reviewed": false,
+    "note": "Machine transcription. Treated as supporting evidence only."
+  },
+  "visual_sampling": {
+    "tool": "dotfiles skills/video-knowledge/scripts/visual_sampler.py --fps 2 (extended in this session to support explicit fps, contact sheets, frame manifest)",
+    "fps": 2,
+    "interval_seconds": 0.5,
+    "frames_dir": "frames/",
+    "frame_manifest": "frame-manifest.json",
+    "contact_sheet_dir": "frame-contact-sheets/",
+    "contact_sheet_per_sheet": 25,
+    "timestamp_source": "ffmpeg showinfo output pts_time, each frame matched to nearest source frame PTS"
+  }
+}

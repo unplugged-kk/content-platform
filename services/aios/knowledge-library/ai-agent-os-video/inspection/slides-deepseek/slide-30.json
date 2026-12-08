@@ -1,0 +1,38 @@
+{
+  "slide_number": "30 / 35",
+  "section": "30 / PART 17 \u00b7 ONLINE",
+  "heading": "How it runs online.",
+  "subheading": "",
+  "lines": [],
+  "cards": [
+    {
+      "name": "Vercel Pro",
+      "role": "Hosting and cron jobs."
+    },
+    {
+      "name": "Neon",
+      "role": "The Postgres database."
+    },
+    {
+      "name": "Resend Pro",
+      "role": "Sign in codes by email."
+    },
+    {
+      "name": "Upstash Redis",
+      "role": "Rate limits."
+    },
+    {
+      "name": "Sentry",
+      "role": "Catches errors."
+    },
+    {
+      "name": "GitHub",
+      "role": "The code and the Brain."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_002615.jpg",
+  "timestamp": "21:47.0",
+  "ocr_number_line": "30 / 35"
+}

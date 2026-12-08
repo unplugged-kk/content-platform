@@ -1,0 +1,148 @@
+{
+  "batch": "batch-325",
+  "frames": [
+    {
+      "frame": "frame_002536.jpg",
+      "timestamp": "21:07.5",
+      "screen_type": "browser",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "AI Agent OS",
+        "RT",
+        "Welcome back, Riley",
+        "You are signing in as riley@example.test.",
+        "Open AI Agent OS",
+        "This link works once."
+      ],
+      "prompts_visible": "",
+      "description": "A light lavender page shows a centered sign-in card titled 'Welcome back, Riley' with a purple 'Open AI Agent OS' button. A video call overlay of a man in a white tank top appears in the lower left corner.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002542.jpg",
+      "timestamp": "21:10.5",
+      "screen_type": "app-ui",
+      "app_guess": "AI Agent OS",
+      "ui_strings": [
+        "AI Agent OS",
+        "AI Systems Society",
+        "Hub",
+        "Mission control",
+        "Connections",
+        "Ask",
+        "Agents",
+        "Bot City",
+        "Brain",
+        "Tools",
+        "Engines",
+        "Approvals",
+        "Welcome back, Riley",
+        "Ask AI Agent OS",
+        "Run a tool"
+      ],
+      "prompts_visible": "",
+      "description": "A dashboard view of AI Agent OS titled 'Welcome back, Riley' with a left sidebar of navigation items and a large ask input box at the top. Below, an 'Your engines, wired in' panel shows Grok Bot, Claude, Gemini and Codex cards wired to a central AI Agent OS hub card that connects to a list of services such as Skool, YouTube and Upwork.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002574.jpg",
+      "timestamp": "21:26.5",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "29 / PART 17 \u00b7 THE STACK",
+        "29 / 35",
+        "The open source base.",
+        "Next.js",
+        "The app.",
+        "React",
+        "The screens.",
+        "TypeScript",
+        "Strict mode.",
+        "Tailwind CSS",
+        "The styling.",
+        "shadcn/ui",
+        "Free dashboard starter.",
+        "Drizzle",
+        "Talks to the database."
+      ],
+      "prompts_visible": "",
+      "description": "A dark slide headed 'The open source base.' shows six cards in a two-by-three grid, each with a logo, a technology name and a short caption. A speaker camera inset sits in the lower left.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002614.jpg",
+      "timestamp": "21:46.5",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "30 / PART 17 \u00b7 ONLINE",
+        "30 / 35",
+        "How it runs online.",
+        "Vercel Pro",
+        "Hosting and cron jobs.",
+        "Neon",
+        "The Postgres database.",
+        "Resend Pro",
+        "Sign in codes by email."
+      ],
+      "prompts_visible": "",
+      "description": "A dark slide titled 'How it runs online.' shows three service cards for Vercel Pro, Neon and Resend Pro. The two right-hand cards appear dimmed compared to the first.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002615.jpg",
+      "timestamp": "21:47.0",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "30 / PART 17 \u00b7 ONLINE",
+        "30 / 35",
+        "How it runs online.",
+        "Vercel Pro",
+        "Hosting and cron jobs.",
+        "Neon",
+        "The Postgres database.",
+        "Resend Pro",
+        "Sign in codes by email.",
+        "Upstash Redis",
+        "Rate limits.",
+        "Sentry",
+        "Catches errors.",
+        "GitHub",
+        "The code and the Brain."
+      ],
+      "prompts_visible": "",
+      "description": "The same 'How it runs online.' slide now shows all six service cards visible at full opacity, adding Upstash Redis, Sentry and GitHub. A cursor sits over the GitHub card.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002633.jpg",
+      "timestamp": "21:56.0",
+      "screen_type": "slide",
+      "app_guess": "",
+      "ui_strings": [
+        "31 / PART 17 \u00b7 LOCKED DOWN",
+        "Locked down.",
+        "Built and tested. Going live next.",
+        "Keys sealed",
+        "AES 256, per member.",
+        "Only 4 show",
+        "The last 4 characters.",
+        "Row level security",
+        "You only see your rows.",
+        "Strict headers",
+        "Blocks framing and bad scripts.",
+        "Server confirm",
+        "Big actions checked twice.",
+        "The master key",
+        "An encrypted Vercel secret."
+      ],
+      "prompts_visible": "",
+      "description": "A dark slide titled 'Locked down.' with the subtitle 'Built and tested. Going live next.' above six security feature cards in a two-by-three grid. Each card has an icon, a heading and a short caption.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 3888
+}

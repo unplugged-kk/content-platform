@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unplugged-kk/content-platform/schemas/video-factory-job.v1.schema.json",
+  "title": "Video Factory Exchange Contract (video-factory.contract.v1)",
+  "description": "Transport-neutral bounded textual job contract shared between ContentForge (and Reel Factory) and Video Factory.",
+  "$defs": {
+    "format": { "enum": ["9:16", "16:9", "1:1"] },
+    "quality": { "enum": ["draft", "medium", "high"] },
+    "language": { "enum": ["en", "hi", "hi-en", "or"] },
+    "externalState": {
+      "enum": ["accepted", "building", "queued", "voicing", "voiced", "rendering", "done", "failed", "unknown"]
+    },
+    "JobRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contractVersion", "jobId", "title", "format", "brief", "script", "storyboard", "voice", "render", "durationMs"],
+      "properties": {
+        "contractVersion": { "const": "video-factory.contract.v1" },
+        "jobId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "format": { "$ref": "#/$defs/format" },
+        "brief": { "type": "string", "maxLength": 8000 },
+        "script": { "type": ["string", "null"], "maxLength": 50000 },
+        "storyboard": { "type": ["string", "null"], "maxLength": 50000 },
+        "voice": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["enabled"],
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "id": { "type": "string", "maxLength": 80 }
+          }
+        },
+        "language": { "$ref": "#/$defs/language" },
+        "render": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["quality"],
+          "properties": {
+            "quality": { "$ref": "#/$defs/quality" }
+          }
+        },
+        "durationMs": { "type": ["integer", "null"], "minimum": 0 }
+      }
+    },
+    "JobStatus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contractVersion", "jobId", "state", "observational"],
+      "properties": {
+        "contractVersion": { "const": "video-factory.contract.v1" },
+        "jobId": { "type": "string", "minLength": 1 },
+        "state": { "$ref": "#/$defs/externalState" },
+        "observational": { "type": "boolean" },
+        "error": { "type": ["string", "null"] },
+        "language": { "type": ["string", "null"] },
+        "languageStatus": { "type": ["string", "null"] },
+        "failureCode": { "type": ["string", "null"] }
+      }
+    },
+    "OutputRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contractVersion", "jobId", "outputIdentity", "mime", "width", "height", "durationMs", "container", "byteSize"],
+      "properties": {
+        "contractVersion": { "const": "video-factory.contract.v1" },
+        "jobId": { "type": "string", "minLength": 1 },
+        "outputIdentity": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "mime": { "const": "video/mp4" },
+        "width": { "type": ["integer", "null"], "minimum": 1 },
+        "height": { "type": ["integer", "null"], "minimum": 1 },
+        "durationMs": { "type": ["integer", "null"], "minimum": 0 },
+        "container": { "const": "mp4" },
+        "byteSize": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

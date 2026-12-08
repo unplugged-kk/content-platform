@@ -1,0 +1,36 @@
+{
+  "slide_number": "33 / 35",
+  "section": "33 / PART 18 \u00b7 THE PROMPT",
+  "heading": "Build your own.",
+  "subheading": "",
+  "lines": [
+    "The whole prompt. Plug and play into your own system."
+  ],
+  "cards": [
+    {
+      "name": "Copy it",
+      "role": "Next slide, one button."
+    },
+    {
+      "name": "Open a folder",
+      "role": "An empty one."
+    },
+    {
+      "name": "Paste it",
+      "role": "Into Claude Code or Codex."
+    },
+    {
+      "name": "Read the plan",
+      "role": "Say yes or fix it."
+    },
+    {
+      "name": "Let it loop",
+      "role": "Check in each day."
+    }
+  ],
+  "footer": "",
+  "confidence": "high",
+  "frame": "frames/frame_002748.jpg",
+  "timestamp": "22:53.5",
+  "ocr_number_line": "33 / 35"
+}

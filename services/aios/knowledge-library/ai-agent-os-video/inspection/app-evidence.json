@@ -1,0 +1,1714 @@
+{
+  "grok bot": {
+    "frames": [
+      [
+        "00:00.0",
+        "frames/frame_000001.jpg",
+        "browser"
+      ],
+      [
+        "00:11.5",
+        "frames/frame_000024.jpg",
+        "browser"
+      ],
+      [
+        "00:31.5",
+        "frames/frame_000064.jpg",
+        "browser"
+      ],
+      [
+        "00:41.0",
+        "frame_000083.jpg",
+        "browser"
+      ],
+      [
+        "00:48.0",
+        "frame_000097.jpg",
+        "browser"
+      ],
+      [
+        "00:51.0",
+        "frame_000103.jpg",
+        "browser"
+      ],
+      [
+        "02:00.0",
+        "frame_000241.jpg",
+        "slide"
+      ],
+      [
+        "02:20.0",
+        "frame_000281.jpg",
+        "slide"
+      ],
+      [
+        "02:28.0",
+        "frame_000297.jpg",
+        "slide"
+      ],
+      [
+        "02:30.5",
+        "frame_000302.jpg",
+        "browser"
+      ],
+      [
+        "02:50.5",
+        "frame_000342.jpg",
+        "browser"
+      ],
+      [
+        "03:07.5",
+        "frame_000376.jpg",
+        "app-ui"
+      ]
+    ],
+    "frame_count": 84,
+    "speech": false,
+    "first": {
+      "timestamp": "00:00.0",
+      "frame": "frames/frame_000001.jpg"
+    }
+  },
+  "claude": {
+    "frames": [
+      [
+        "00:00.0",
+        "frames/frame_000001.jpg",
+        "browser"
+      ],
+      [
+        "00:11.5",
+        "frames/frame_000024.jpg",
+        "browser"
+      ],
+      [
+        "00:31.5",
+        "frames/frame_000064.jpg",
+        "browser"
+      ],
+      [
+        "00:41.0",
+        "frame_000083.jpg",
+        "browser"
+      ],
+      [
+        "00:44.5",
+        "frame_000090.jpg",
+        "browser"
+      ],
+      [
+        "00:47.5",
+        "frame_000096.jpg",
+        "browser"
+      ],
+      [
+        "00:48.0",
+        "frame_000097.jpg",
+        "browser"
+      ],
+      [
+        "00:51.0",
+        "frame_000103.jpg",
+        "browser"
+      ],
+      [
+        "02:00.0",
+        "frame_000241.jpg",
+        "slide"
+      ],
+      [
+        "02:20.0",
+        "frame_000281.jpg",
+        "slide"
+      ],
+      [
+        "02:28.0",
+        "frame_000297.jpg",
+        "slide"
+      ],
+      [
+        "02:30.5",
+        "frame_000302.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 93,
+    "speech": true,
+    "first": {
+      "timestamp": "00:00.0",
+      "frame": "frames/frame_000001.jpg"
+    }
+  },
+  "gemini": {
+    "frames": [
+      [
+        "00:00.0",
+        "frames/frame_000001.jpg",
+        "browser"
+      ],
+      [
+        "00:11.5",
+        "frames/frame_000024.jpg",
+        "browser"
+      ],
+      [
+        "00:41.0",
+        "frame_000083.jpg",
+        "browser"
+      ],
+      [
+        "00:47.5",
+        "frame_000096.jpg",
+        "browser"
+      ],
+      [
+        "00:48.0",
+        "frame_000097.jpg",
+        "browser"
+      ],
+      [
+        "00:49.5",
+        "frame_000100.jpg",
+        "browser"
+      ],
+      [
+        "00:51.0",
+        "frame_000103.jpg",
+        "browser"
+      ],
+      [
+        "02:00.0",
+        "frame_000241.jpg",
+        "slide"
+      ],
+      [
+        "02:20.0",
+        "frame_000281.jpg",
+        "slide"
+      ],
+      [
+        "02:28.0",
+        "frame_000297.jpg",
+        "slide"
+      ],
+      [
+        "02:30.5",
+        "frame_000302.jpg",
+        "browser"
+      ],
+      [
+        "03:00.5",
+        "frame_000362.jpg",
+        "app-ui"
+      ]
+    ],
+    "frame_count": 69,
+    "speech": true,
+    "first": {
+      "timestamp": "00:00.0",
+      "frame": "frames/frame_000001.jpg"
+    }
+  },
+  "codex": {
+    "frames": [
+      [
+        "00:00.0",
+        "frames/frame_000001.jpg",
+        "browser"
+      ],
+      [
+        "00:48.0",
+        "frame_000097.jpg",
+        "browser"
+      ],
+      [
+        "02:00.0",
+        "frame_000241.jpg",
+        "slide"
+      ],
+      [
+        "02:20.0",
+        "frame_000281.jpg",
+        "slide"
+      ],
+      [
+        "02:28.0",
+        "frame_000297.jpg",
+        "slide"
+      ],
+      [
+        "02:30.5",
+        "frame_000302.jpg",
+        "browser"
+      ],
+      [
+        "02:50.5",
+        "frame_000342.jpg",
+        "browser"
+      ],
+      [
+        "03:22.5",
+        "frame_000406.jpg",
+        "browser"
+      ],
+      [
+        "03:24.0",
+        "frame_000409.jpg",
+        "browser"
+      ],
+      [
+        "03:25.0",
+        "frame_000411.jpg",
+        "browser"
+      ],
+      [
+        "03:27.0",
+        "frame_000415.jpg",
+        "slide"
+      ],
+      [
+        "04:19.5",
+        "frame_000520.jpg",
+        "app-ui"
+      ]
+    ],
+    "frame_count": 32,
+    "speech": true,
+    "first": {
+      "timestamp": "00:00.0",
+      "frame": "frames/frame_000001.jpg"
+    }
+  },
+  "meta muse": {
+    "frames": [
+      [
+        "02:00.0",
+        "frame_000241.jpg",
+        "slide"
+      ],
+      [
+        "02:20.0",
+        "frame_000281.jpg",
+        "slide"
+      ],
+      [
+        "04:07.0",
+        "frame_000495.jpg",
+        "browser"
+      ],
+      [
+        "04:09.0",
+        "frame_000499.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 4,
+    "speech": false,
+    "first": {
+      "timestamp": "02:00.0",
+      "frame": "frame_000241.jpg"
+    }
+  },
+  "hermes": {
+    "frames": [
+      [
+        "07:03.0",
+        "frame_000847.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 1,
+    "speech": true,
+    "first": {
+      "timestamp": "07:03.0",
+      "frame": "frame_000847.jpg"
+    }
+  },
+  "fable": {
+    "frames": [
+      [
+        "07:03.0",
+        "frame_000847.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 1,
+    "speech": true,
+    "first": {
+      "timestamp": "07:03.0",
+      "frame": "frame_000847.jpg"
+    }
+  },
+  "skool": {
+    "frames": [
+      [
+        "03:22.0",
+        "frame_000405.jpg",
+        "app-ui"
+      ],
+      [
+        "08:50.0",
+        "frame_001061.jpg",
+        "browser"
+      ],
+      [
+        "12:16.5",
+        "frame_001474.jpg",
+        "browser"
+      ],
+      [
+        "12:17.0",
+        "frame_001475.jpg",
+        "browser"
+      ],
+      [
+        "12:17.5",
+        "frame_001476.jpg",
+        "browser"
+      ],
+      [
+        "12:18.0",
+        "frame_001477.jpg",
+        "browser"
+      ],
+      [
+        "12:19.0",
+        "frame_001479.jpg",
+        "browser"
+      ],
+      [
+        "12:19.5",
+        "frame_001480.jpg",
+        "browser"
+      ],
+      [
+        "12:43.5",
+        "frame_001528.jpg",
+        "browser"
+      ],
+      [
+        "12:47.0",
+        "frame_001535.jpg",
+        "browser"
+      ],
+      [
+        "12:49.0",
+        "frame_001539.jpg",
+        "browser"
+      ],
+      [
+        "12:51.5",
+        "frame_001544.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 52,
+    "speech": false,
+    "first": {
+      "timestamp": "03:22.0",
+      "frame": "frame_000405.jpg"
+    }
+  },
+  "dopamine digital": {
+    "frames": [
+      [
+        "00:47.5",
+        "frame_000096.jpg",
+        "browser"
+      ],
+      [
+        "04:17.0",
+        "frame_000515.jpg",
+        "app-ui"
+      ],
+      [
+        "15:10.5",
+        "frame_001822.jpg",
+        "browser"
+      ],
+      [
+        "23:31.0",
+        "frame_002823.jpg",
+        "browser"
+      ],
+      [
+        "23:40.0",
+        "frame_002841.jpg",
+        "browser"
+      ],
+      [
+        "23:45.5",
+        "frame_002852.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 6,
+    "speech": true,
+    "first": {
+      "timestamp": "00:47.5",
+      "frame": "frame_000096.jpg"
+    }
+  },
+  "apify": {
+    "frames": [
+      [
+        "03:36.0",
+        "frame_000433.jpg",
+        "slide"
+      ],
+      [
+        "03:56.0",
+        "frame_000473.jpg",
+        "slide"
+      ],
+      [
+        "04:12.5",
+        "frame_000506.jpg",
+        "browser"
+      ],
+      [
+        "04:13.5",
+        "frame_000508.jpg",
+        "browser"
+      ],
+      [
+        "04:14.0",
+        "frame_000509.jpg",
+        "browser"
+      ],
+      [
+        "04:14.5",
+        "frame_000510.jpg",
+        "browser"
+      ],
+      [
+        "04:15.0",
+        "frame_000511.jpg",
+        "browser"
+      ],
+      [
+        "04:16.0",
+        "frame_000513.jpg",
+        "browser"
+      ],
+      [
+        "04:16.5",
+        "frame_000514.jpg",
+        "browser"
+      ],
+      [
+        "04:17.5",
+        "frame_000516.jpg",
+        "app-ui"
+      ],
+      [
+        "04:22.0",
+        "frame_000525.jpg",
+        "browser"
+      ],
+      [
+        "04:30.0",
+        "frame_000541.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 13,
+    "speech": false,
+    "first": {
+      "timestamp": "03:36.0",
+      "frame": "frame_000433.jpg"
+    }
+  },
+  "instantly": {
+    "frames": [
+      [
+        "03:36.0",
+        "frame_000433.jpg",
+        "slide"
+      ],
+      [
+        "03:56.0",
+        "frame_000473.jpg",
+        "slide"
+      ],
+      [
+        "04:12.5",
+        "frame_000506.jpg",
+        "browser"
+      ],
+      [
+        "04:13.5",
+        "frame_000508.jpg",
+        "browser"
+      ],
+      [
+        "04:14.0",
+        "frame_000509.jpg",
+        "browser"
+      ],
+      [
+        "04:14.5",
+        "frame_000510.jpg",
+        "browser"
+      ],
+      [
+        "04:15.0",
+        "frame_000511.jpg",
+        "browser"
+      ],
+      [
+        "04:16.0",
+        "frame_000513.jpg",
+        "browser"
+      ],
+      [
+        "04:16.5",
+        "frame_000514.jpg",
+        "browser"
+      ],
+      [
+        "04:17.5",
+        "frame_000516.jpg",
+        "app-ui"
+      ],
+      [
+        "04:22.0",
+        "frame_000525.jpg",
+        "browser"
+      ],
+      [
+        "04:26.5",
+        "frame_000534.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 14,
+    "speech": true,
+    "first": {
+      "timestamp": "03:36.0",
+      "frame": "frame_000433.jpg"
+    }
+  },
+  "whop": {
+    "frames": [
+      [
+        "04:12.5",
+        "frame_000506.jpg",
+        "browser"
+      ],
+      [
+        "04:13.5",
+        "frame_000508.jpg",
+        "browser"
+      ],
+      [
+        "04:14.0",
+        "frame_000509.jpg",
+        "browser"
+      ],
+      [
+        "04:14.5",
+        "frame_000510.jpg",
+        "browser"
+      ],
+      [
+        "04:15.0",
+        "frame_000511.jpg",
+        "browser"
+      ],
+      [
+        "04:16.0",
+        "frame_000513.jpg",
+        "browser"
+      ],
+      [
+        "04:16.5",
+        "frame_000514.jpg",
+        "browser"
+      ],
+      [
+        "04:18.5",
+        "frame_000518.jpg",
+        "app-ui"
+      ],
+      [
+        "04:22.0",
+        "frame_000525.jpg",
+        "browser"
+      ],
+      [
+        "04:26.0",
+        "frame_000533.jpg",
+        "browser"
+      ],
+      [
+        "04:28.0",
+        "frame_000537.jpg",
+        "browser"
+      ],
+      [
+        "04:44.5",
+        "frame_000570.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 18,
+    "speech": false,
+    "first": {
+      "timestamp": "04:12.5",
+      "frame": "frame_000506.jpg"
+    }
+  },
+  "ai ark": {
+    "frames": [
+      [
+        "04:12.5",
+        "frame_000506.jpg",
+        "browser"
+      ],
+      [
+        "04:13.5",
+        "frame_000508.jpg",
+        "browser"
+      ],
+      [
+        "04:14.0",
+        "frame_000509.jpg",
+        "browser"
+      ],
+      [
+        "04:14.5",
+        "frame_000510.jpg",
+        "browser"
+      ],
+      [
+        "04:15.0",
+        "frame_000511.jpg",
+        "browser"
+      ],
+      [
+        "04:16.0",
+        "frame_000513.jpg",
+        "browser"
+      ],
+      [
+        "04:16.5",
+        "frame_000514.jpg",
+        "browser"
+      ],
+      [
+        "04:18.5",
+        "frame_000518.jpg",
+        "app-ui"
+      ],
+      [
+        "04:22.0",
+        "frame_000525.jpg",
+        "browser"
+      ],
+      [
+        "04:26.0",
+        "frame_000533.jpg",
+        "browser"
+      ],
+      [
+        "04:27.5",
+        "frame_000536.jpg",
+        "browser"
+      ],
+      [
+        "04:28.0",
+        "frame_000537.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 17,
+    "speech": false,
+    "first": {
+      "timestamp": "04:12.5",
+      "frame": "frame_000506.jpg"
+    }
+  },
+  "lovable": {
+    "frames": [
+      [
+        "03:36.0",
+        "frame_000433.jpg",
+        "slide"
+      ],
+      [
+        "03:56.0",
+        "frame_000473.jpg",
+        "slide"
+      ],
+      [
+        "04:13.5",
+        "frame_000508.jpg",
+        "browser"
+      ],
+      [
+        "04:14.0",
+        "frame_000509.jpg",
+        "browser"
+      ],
+      [
+        "04:14.5",
+        "frame_000510.jpg",
+        "browser"
+      ],
+      [
+        "04:15.0",
+        "frame_000511.jpg",
+        "browser"
+      ],
+      [
+        "04:16.0",
+        "frame_000513.jpg",
+        "browser"
+      ],
+      [
+        "04:16.5",
+        "frame_000514.jpg",
+        "browser"
+      ],
+      [
+        "04:19.5",
+        "frame_000520.jpg",
+        "app-ui"
+      ],
+      [
+        "04:23.0",
+        "frame_000527.jpg",
+        "browser"
+      ],
+      [
+        "04:26.5",
+        "frame_000534.jpg",
+        "browser"
+      ],
+      [
+        "04:27.5",
+        "frame_000536.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 16,
+    "speech": true,
+    "first": {
+      "timestamp": "03:36.0",
+      "frame": "frame_000433.jpg"
+    }
+  },
+  "vercel": {
+    "frames": [
+      [
+        "21:46.5",
+        "frame_002614.jpg",
+        "slide"
+      ],
+      [
+        "21:47.0",
+        "frame_002615.jpg",
+        "slide"
+      ],
+      [
+        "21:56.0",
+        "frame_002633.jpg",
+        "slide"
+      ],
+      [
+        "22:16.0",
+        "frames/frame_002673.jpg",
+        "slide"
+      ],
+      [
+        "23:24.0",
+        "frame_002809.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 5,
+    "speech": false,
+    "first": {
+      "timestamp": "21:46.5",
+      "frame": "frame_002614.jpg"
+    }
+  },
+  "neon": {
+    "frames": [
+      [
+        "21:46.5",
+        "frame_002614.jpg",
+        "slide"
+      ],
+      [
+        "21:47.0",
+        "frame_002615.jpg",
+        "slide"
+      ],
+      [
+        "23:24.0",
+        "frame_002809.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 3,
+    "speech": true,
+    "first": {
+      "timestamp": "21:46.5",
+      "frame": "frame_002614.jpg"
+    }
+  },
+  "resend": {
+    "frames": [
+      [
+        "21:46.5",
+        "frame_002614.jpg",
+        "slide"
+      ],
+      [
+        "21:47.0",
+        "frame_002615.jpg",
+        "slide"
+      ],
+      [
+        "23:24.0",
+        "frame_002809.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 3,
+    "speech": true,
+    "first": {
+      "timestamp": "21:46.5",
+      "frame": "frame_002614.jpg"
+    }
+  },
+  "upstash": {
+    "frames": [
+      [
+        "21:47.0",
+        "frame_002615.jpg",
+        "slide"
+      ],
+      [
+        "23:24.0",
+        "frame_002809.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 2,
+    "speech": true,
+    "first": {
+      "timestamp": "21:47.0",
+      "frame": "frame_002615.jpg"
+    }
+  },
+  "sentry": {
+    "frames": [
+      [
+        "21:47.0",
+        "frame_002615.jpg",
+        "slide"
+      ],
+      [
+        "23:24.0",
+        "frame_002809.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 2,
+    "speech": true,
+    "first": {
+      "timestamp": "21:47.0",
+      "frame": "frame_002615.jpg"
+    }
+  },
+  "github": {
+    "frames": [
+      [
+        "07:21.0",
+        "frame_000883.jpg",
+        "slide"
+      ],
+      [
+        "07:41.0",
+        "frame_000923.jpg",
+        "slide"
+      ],
+      [
+        "07:55.0",
+        "frame_000951.jpg",
+        "slide"
+      ],
+      [
+        "08:15.0",
+        "frame_000991.jpg",
+        "slide"
+      ],
+      [
+        "08:22.5",
+        "frame_001006.jpg",
+        "app-ui"
+      ],
+      [
+        "08:42.5",
+        "frame_001046.jpg",
+        "app-ui"
+      ],
+      [
+        "08:44.0",
+        "frame_001049.jpg",
+        "app-ui"
+      ],
+      [
+        "08:57.5",
+        "frames/frame_001076.jpg",
+        "app-ui"
+      ],
+      [
+        "12:17.0",
+        "frame_001475.jpg",
+        "browser"
+      ],
+      [
+        "12:17.5",
+        "frame_001476.jpg",
+        "browser"
+      ],
+      [
+        "12:18.0",
+        "frame_001477.jpg",
+        "browser"
+      ],
+      [
+        "21:47.0",
+        "frame_002615.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 13,
+    "speech": true,
+    "first": {
+      "timestamp": "07:21.0",
+      "frame": "frame_000883.jpg"
+    }
+  },
+  "next.js": {
+    "frames": [
+      [
+        "21:26.5",
+        "frame_002574.jpg",
+        "slide"
+      ],
+      [
+        "23:22.0",
+        "frame_002805.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 2,
+    "speech": false,
+    "first": {
+      "timestamp": "21:26.5",
+      "frame": "frame_002574.jpg"
+    }
+  },
+  "react": {
+    "frames": [
+      [
+        "13:05.5",
+        "frame_001572.jpg",
+        "browser"
+      ],
+      [
+        "13:06.5",
+        "frame_001574.jpg",
+        "browser"
+      ],
+      [
+        "21:26.5",
+        "frame_002574.jpg",
+        "slide"
+      ],
+      [
+        "23:22.0",
+        "frame_002805.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 4,
+    "speech": true,
+    "first": {
+      "timestamp": "13:05.5",
+      "frame": "frame_001572.jpg"
+    }
+  },
+  "typescript": {
+    "frames": [
+      [
+        "21:26.5",
+        "frame_002574.jpg",
+        "slide"
+      ],
+      [
+        "23:22.0",
+        "frame_002805.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 2,
+    "speech": true,
+    "first": {
+      "timestamp": "21:26.5",
+      "frame": "frame_002574.jpg"
+    }
+  },
+  "tailwind": {
+    "frames": [
+      [
+        "21:26.5",
+        "frame_002574.jpg",
+        "slide"
+      ],
+      [
+        "23:22.0",
+        "frame_002805.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 2,
+    "speech": true,
+    "first": {
+      "timestamp": "21:26.5",
+      "frame": "frame_002574.jpg"
+    }
+  },
+  "shadcn": {
+    "frames": [
+      [
+        "21:26.5",
+        "frame_002574.jpg",
+        "slide"
+      ],
+      [
+        "23:22.0",
+        "frame_002805.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 2,
+    "speech": false,
+    "first": {
+      "timestamp": "21:26.5",
+      "frame": "frame_002574.jpg"
+    }
+  },
+  "drizzle": {
+    "frames": [
+      [
+        "21:26.5",
+        "frame_002574.jpg",
+        "slide"
+      ],
+      [
+        "23:22.0",
+        "frame_002805.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 2,
+    "speech": true,
+    "first": {
+      "timestamp": "21:26.5",
+      "frame": "frame_002574.jpg"
+    }
+  },
+  "playwright": {
+    "frames": [
+      [
+        "22:25.0",
+        "frames/frame_002691.jpg",
+        "terminal"
+      ],
+      [
+        "22:26.0",
+        "frames/frame_002693.jpg",
+        "terminal"
+      ],
+      [
+        "22:27.0",
+        "frames/frame_002695.jpg",
+        "terminal"
+      ],
+      [
+        "22:27.5",
+        "frames/frame_002696.jpg",
+        "terminal"
+      ],
+      [
+        "22:28.0",
+        "frames/frame_002697.jpg",
+        "terminal"
+      ],
+      [
+        "22:29.5",
+        "frame_002700.jpg",
+        "slide"
+      ],
+      [
+        "22:30.0",
+        "frame_002701.jpg",
+        "slide"
+      ],
+      [
+        "22:30.5",
+        "frame_002702.jpg",
+        "slide"
+      ],
+      [
+        "22:33.5",
+        "frame_002708.jpg",
+        "slide"
+      ],
+      [
+        "22:34.0",
+        "frame_002709.jpg",
+        "slide"
+      ],
+      [
+        "22:35.0",
+        "frame_002711.jpg",
+        "slide"
+      ],
+      [
+        "22:37.5",
+        "frame_002716.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 14,
+    "speech": false,
+    "first": {
+      "timestamp": "22:25.0",
+      "frame": "frames/frame_002691.jpg"
+    }
+  },
+  "vitest": {
+    "frames": [],
+    "frame_count": 0,
+    "speech": false,
+    "first": null
+  },
+  "zod": {
+    "frames": [
+      [
+        "23:22.0",
+        "frame_002805.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 1,
+    "speech": false,
+    "first": {
+      "timestamp": "23:22.0",
+      "frame": "frame_002805.jpg"
+    }
+  },
+  "pnpm": {
+    "frames": [
+      [
+        "22:25.0",
+        "frames/frame_002691.jpg",
+        "terminal"
+      ],
+      [
+        "22:26.0",
+        "frames/frame_002693.jpg",
+        "terminal"
+      ],
+      [
+        "22:27.0",
+        "frames/frame_002695.jpg",
+        "terminal"
+      ],
+      [
+        "22:27.5",
+        "frames/frame_002696.jpg",
+        "terminal"
+      ],
+      [
+        "22:28.0",
+        "frames/frame_002697.jpg",
+        "terminal"
+      ],
+      [
+        "22:29.5",
+        "frame_002700.jpg",
+        "slide"
+      ],
+      [
+        "22:30.0",
+        "frame_002701.jpg",
+        "slide"
+      ],
+      [
+        "22:30.5",
+        "frame_002702.jpg",
+        "slide"
+      ],
+      [
+        "22:33.5",
+        "frame_002708.jpg",
+        "slide"
+      ],
+      [
+        "22:34.0",
+        "frame_002709.jpg",
+        "slide"
+      ],
+      [
+        "22:35.0",
+        "frame_002711.jpg",
+        "slide"
+      ],
+      [
+        "22:37.5",
+        "frame_002716.jpg",
+        "slide"
+      ]
+    ],
+    "frame_count": 14,
+    "speech": false,
+    "first": {
+      "timestamp": "22:25.0",
+      "frame": "frames/frame_002691.jpg"
+    }
+  },
+  "ai agent os": {
+    "frames": [
+      [
+        "00:00.0",
+        "frames/frame_000001.jpg",
+        "browser"
+      ],
+      [
+        "00:11.5",
+        "frames/frame_000024.jpg",
+        "browser"
+      ],
+      [
+        "00:18.0",
+        "frames/frame_000037.jpg",
+        "browser"
+      ],
+      [
+        "00:24.0",
+        "frames/frame_000049.jpg",
+        "browser"
+      ],
+      [
+        "00:38.5",
+        "frames/frame_000078.jpg",
+        "browser"
+      ],
+      [
+        "00:41.0",
+        "frame_000083.jpg",
+        "browser"
+      ],
+      [
+        "00:44.0",
+        "frame_000089.jpg",
+        "browser"
+      ],
+      [
+        "00:44.5",
+        "frame_000090.jpg",
+        "browser"
+      ],
+      [
+        "00:45.0",
+        "frame_000091.jpg",
+        "browser"
+      ],
+      [
+        "00:45.5",
+        "frame_000092.jpg",
+        "browser"
+      ],
+      [
+        "00:46.0",
+        "frame_000093.jpg",
+        "browser"
+      ],
+      [
+        "00:47.5",
+        "frame_000096.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 230,
+    "speech": true,
+    "first": {
+      "timestamp": "00:00.0",
+      "frame": "frames/frame_000001.jpg"
+    }
+  },
+  "bot city": {
+    "frames": [
+      [
+        "00:11.5",
+        "frames/frame_000024.jpg",
+        "browser"
+      ],
+      [
+        "04:20.5",
+        "frame_000522.jpg",
+        "app-ui"
+      ],
+      [
+        "04:36.5",
+        "frame_000554.jpg",
+        "app-ui"
+      ],
+      [
+        "05:21.5",
+        "frames/frame_000644.jpg",
+        "browser"
+      ],
+      [
+        "06:33.0",
+        "frame_000787.jpg",
+        "app-ui"
+      ],
+      [
+        "06:51.5",
+        "frame_000824.jpg",
+        "browser"
+      ],
+      [
+        "06:56.0",
+        "frame_000833.jpg",
+        "browser"
+      ],
+      [
+        "08:19.0",
+        "frame_000999.jpg",
+        "app-ui"
+      ],
+      [
+        "08:22.0",
+        "frame_001005.jpg",
+        "app-ui"
+      ],
+      [
+        "08:47.5",
+        "frame_001056.jpg",
+        "browser"
+      ],
+      [
+        "08:49.0",
+        "frame_001059.jpg",
+        "browser"
+      ],
+      [
+        "08:50.0",
+        "frame_001061.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 30,
+    "speech": true,
+    "first": {
+      "timestamp": "00:11.5",
+      "frame": "frames/frame_000024.jpg"
+    }
+  },
+  "digital product suite": {
+    "frames": [
+      [
+        "00:24.0",
+        "frames/frame_000049.jpg",
+        "browser"
+      ],
+      [
+        "04:20.5",
+        "frame_000522.jpg",
+        "app-ui"
+      ],
+      [
+        "04:29.0",
+        "frame_000539.jpg",
+        "browser"
+      ],
+      [
+        "04:30.0",
+        "frame_000541.jpg",
+        "browser"
+      ],
+      [
+        "04:33.0",
+        "frame_000547.jpg",
+        "browser"
+      ],
+      [
+        "04:33.5",
+        "frame_000548.jpg",
+        "browser"
+      ],
+      [
+        "04:36.0",
+        "frame_000553.jpg",
+        "browser"
+      ],
+      [
+        "08:47.5",
+        "frame_001056.jpg",
+        "browser"
+      ],
+      [
+        "09:41.0",
+        "frame_001163.jpg",
+        "browser"
+      ],
+      [
+        "09:41.5",
+        "frame_001164.jpg",
+        "browser"
+      ],
+      [
+        "09:42.0",
+        "frame_001165.jpg",
+        "browser"
+      ],
+      [
+        "09:42.5",
+        "frame_001166.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 48,
+    "speech": true,
+    "first": {
+      "timestamp": "00:24.0",
+      "frame": "frames/frame_000049.jpg"
+    }
+  },
+  "thumbnail studio": {
+    "frames": [
+      [
+        "00:31.5",
+        "frames/frame_000064.jpg",
+        "browser"
+      ],
+      [
+        "00:38.5",
+        "frames/frame_000078.jpg",
+        "browser"
+      ],
+      [
+        "01:30.5",
+        "frame_000182.jpg",
+        "slide"
+      ],
+      [
+        "04:07.0",
+        "frame_000495.jpg",
+        "browser"
+      ],
+      [
+        "04:17.0",
+        "frame_000515.jpg",
+        "app-ui"
+      ],
+      [
+        "04:20.5",
+        "frame_000522.jpg",
+        "app-ui"
+      ],
+      [
+        "08:47.5",
+        "frame_001056.jpg",
+        "browser"
+      ],
+      [
+        "09:41.0",
+        "frame_001163.jpg",
+        "browser"
+      ],
+      [
+        "09:41.5",
+        "frame_001164.jpg",
+        "browser"
+      ],
+      [
+        "09:42.0",
+        "frame_001165.jpg",
+        "browser"
+      ],
+      [
+        "09:42.5",
+        "frame_001166.jpg",
+        "browser"
+      ],
+      [
+        "09:43.0",
+        "frame_001167.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 41,
+    "speech": true,
+    "first": {
+      "timestamp": "00:31.5",
+      "frame": "frames/frame_000064.jpg"
+    }
+  },
+  "100-day": {
+    "frames": [
+      [
+        "00:18.0",
+        "frames/frame_000037.jpg",
+        "browser"
+      ],
+      [
+        "04:20.5",
+        "frame_000522.jpg",
+        "app-ui"
+      ],
+      [
+        "04:36.5",
+        "frame_000554.jpg",
+        "app-ui"
+      ],
+      [
+        "08:44.0",
+        "frame_001049.jpg",
+        "app-ui"
+      ],
+      [
+        "08:47.5",
+        "frame_001056.jpg",
+        "browser"
+      ],
+      [
+        "08:50.0",
+        "frame_001061.jpg",
+        "browser"
+      ],
+      [
+        "08:53.5",
+        "frame_001068.jpg",
+        "browser"
+      ],
+      [
+        "08:56.5",
+        "frames/frame_001074.jpg",
+        "app-ui"
+      ],
+      [
+        "09:41.0",
+        "frame_001163.jpg",
+        "browser"
+      ],
+      [
+        "09:41.5",
+        "frame_001164.jpg",
+        "browser"
+      ],
+      [
+        "09:42.0",
+        "frame_001165.jpg",
+        "browser"
+      ],
+      [
+        "09:42.5",
+        "frame_001166.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 35,
+    "speech": false,
+    "first": {
+      "timestamp": "00:18.0",
+      "frame": "frames/frame_000037.jpg"
+    }
+  },
+  "subscriptions": {
+    "frames": [
+      [
+        "04:20.5",
+        "frame_000522.jpg",
+        "app-ui"
+      ],
+      [
+        "04:36.5",
+        "frame_000554.jpg",
+        "app-ui"
+      ],
+      [
+        "08:47.5",
+        "frame_001056.jpg",
+        "browser"
+      ],
+      [
+        "08:49.0",
+        "frame_001059.jpg",
+        "browser"
+      ],
+      [
+        "08:50.0",
+        "frame_001061.jpg",
+        "browser"
+      ],
+      [
+        "08:52.0",
+        "frame_001065.jpg",
+        "browser"
+      ],
+      [
+        "08:53.5",
+        "frame_001068.jpg",
+        "browser"
+      ],
+      [
+        "08:55.5",
+        "frame_001072.jpg",
+        "browser"
+      ],
+      [
+        "09:41.0",
+        "frame_001163.jpg",
+        "browser"
+      ],
+      [
+        "09:41.5",
+        "frame_001164.jpg",
+        "browser"
+      ],
+      [
+        "09:42.0",
+        "frame_001165.jpg",
+        "browser"
+      ],
+      [
+        "09:42.5",
+        "frame_001166.jpg",
+        "browser"
+      ]
+    ],
+    "frame_count": 34,
+    "speech": true,
+    "first": {
+      "timestamp": "04:20.5",
+      "frame": "frame_000522.jpg"
+    }
+  },
+  "saas": {
+    "frames": [],
+    "frame_count": 0,
+    "speech": false,
+    "first": null
+  }
+}

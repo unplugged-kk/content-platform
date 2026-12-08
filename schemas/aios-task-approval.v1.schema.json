@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unplugged-kk/content-platform/schemas/aios-task-approval.v1.schema.json",
+  "title": "AIOS Control Plane Task, Run & Dual-Hash Approval Contract (v1)",
+  "description": "Domain-agnostic wire contract for delegating agent runs and immutable dual-hash approvals to services/aios.",
+  "$defs": {
+    "TaskState": {
+      "enum": ["draft", "planned", "running", "waiting_approval", "waiting_input", "done", "failed", "cancelled"]
+    },
+    "RunState": {
+      "enum": ["queued", "starting", "running", "paused_for_approval", "succeeded", "failed", "cancelled"]
+    },
+    "ApprovalDecision": {
+      "enum": ["approved", "rejected", "expired", "invalidated"]
+    },
+    "ActionEnvelope": {
+      "type": "object",
+      "required": ["executable", "argv", "cwd"],
+      "properties": {
+        "executable": { "type": "string", "minLength": 1 },
+        "argv": { "type": "array", "items": { "type": "string" } },
+        "cwd": { "type": "string" },
+        "write_scope": { "type": "array", "items": { "type": "string" } },
+        "network_scope": { "type": "array", "items": { "type": "string" } },
+        "env_key_names": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "ApprovalRecord": {
+      "type": "object",
+      "required": [
+        "id", "run_id", "task_id", "kind", "action_class",
+        "payload_hash", "action_hash", "canonicalization_version",
+        "policy_version", "rule_id", "requested_at", "expires_at"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "task_id": { "type": "string", "minLength": 1 },
+        "kind": { "type": "string", "minLength": 1 },
+        "action_class": { "type": "string", "minLength": 1 },
+        "payload_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "action_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "canonicalization_version": { "const": "v1" },
+        "policy_version": { "type": "string", "minLength": 1 },
+        "rule_id": { "type": "string", "minLength": 1 },
+        "requested_at": { "type": "string", "minLength": 1 },
+        "expires_at": { "type": "string", "minLength": 1 },
+        "decision": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/ApprovalDecision" }] },
+        "decided_by": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

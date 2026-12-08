@@ -1,0 +1,158 @@
+# ContentForge — local production-like stack.
+#
+# Purpose: run the real application locally for dogfooding. This is a
+# production-like environment, not a test harness — see docs/DOGFOODING.md.
+#
+#   docker compose up --build -d      start (builds the image first time)
+#   docker compose logs -f app        follow application logs
+#   docker compose restart            restart WITHOUT losing data or queued jobs
+#   docker compose down               stop, KEEPS the database volume
+#   docker compose down -v            stop AND DESTROY ALL LOCAL DATA (see below)
+#
+# DESTRUCTIVE: `down -v` deletes the named volume and with it every story,
+# artifact, revision, schedule, publication, learning record and queued job.
+# There is no automatic reset anywhere in this file — losing local data is
+# always something you typed deliberately.
+#
+# Architecture note: there is deliberately ONE application service. The server
+# process runs the migrations (`server/index.ts` `migrate(...)`) and starts the
+# schedulers (`startSchedulers()`) in the same process. Adding a second
+# "worker" container would mean running a second scheduler against the same
+# queue, which this application does not support — so it is not done here.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: contentforge-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-cfuser}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cfpass}
+      POSTGRES_DB: ${POSTGRES_DB:-contentforge}
+    ports:
+      # Bound to LOOPBACK on purpose. Locally this is still `localhost:5432` for
+      # psql; on a VPS it means Postgres is never reachable from the internet.
+      # `make up` (local) and `make vps` (VPS) layer an overlay on top of this
+      # file — see docker-compose.local.yml / docker-compose.vps.yml.
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - contentforge_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-cfuser} -d ${POSTGRES_DB:-contentforge}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: contentforge-app
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      # Loopback-bound too: cloudflared reaches the app over the compose network
+      # (`http://app:5000`), so the host port exists only for convenience.
+      - "127.0.0.1:${APP_PORT:-3000}:5000"
+    # Real credentials come from the gitignored env file — never from this
+    # file, and never into git. It defaults to `.env` beside this file, but an
+    # operator can keep it OUTSIDE the working tree (surviving a re-clone or a
+    # `git clean -xfd`) by exporting an absolute path:
+    #   CONTENTFORGE_ENV_FILE=$HOME/.contentos/contentforge.env make vps
+    env_file:
+      - ${CONTENTFORGE_ENV_FILE:-.env}
+    environment:
+      NODE_ENV: production
+      PORT: "5000"
+      # LOCAL ONLY. The session cookie is marked Secure whenever NODE_ENV is
+      # "production" (server/index.ts:149). This stack is plain HTTP on your
+      # machine, so the flag is disabled here. Override to "1" on a real
+      # deployment behind TLS (e.g. behind Cloudflare Tunnel with TRUST_PROXY=1).
+      SESSION_COOKIE_SECURE: "${SESSION_COOKIE_SECURE:-1}"
+      DATABASE_URL: postgresql://${POSTGRES_USER:-cfuser}:${POSTGRES_PASSWORD:-cfpass}@postgres:5432/${POSTGRES_DB:-contentforge}
+    # Fail closed, with a message that says what to do. The application already
+    # refuses to boot on a dev-default SESSION_SECRET (Phase 30); this front
+    # door turns that into a readable error instead of a crash loop, and names
+    # exactly which variable is missing.
+    command:
+      - sh
+      - -c
+      - |
+        missing=""
+        [ -n "$$SESSION_SECRET" ] || missing="$$missing SESSION_SECRET"
+        [ -z "$$missing" ] || {
+          echo "FATAL: missing required environment:$$missing" >&2
+          echo "       Set them in .env — see .env.example and LOCAL_DEPLOYMENT_REPORT.md." >&2
+          exit 1
+        }
+        case "$$SESSION_SECRET" in
+          change-me*|changeme*|dev*|test*|"")
+            echo "FATAL: SESSION_SECRET is a development default; the application refuses to boot with it." >&2
+            echo "       Generate one: openssl rand -base64 48   (then put it in .env)" >&2
+            exit 1 ;;
+        esac
+        if [ -z "$$ENCRYPTION_KEY" ]; then
+          echo "WARN: ENCRYPTION_KEY is not set. The server derives one from SESSION_SECRET." >&2
+          echo "      That works, but changing SESSION_SECRET later will make every stored provider token unreadable." >&2
+          echo "      For a multi-day run, set a dedicated ENCRYPTION_KEY in .env and keep it stable." >&2
+        fi
+        exec node dist/index.cjs
+    healthcheck:
+      # Readiness already reflects real PostgreSQL connectivity — a process that
+      # cannot use the database does not report healthy.
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:5000/api/ready').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+    volumes:
+      # Persist user-uploaded and generated media across container recreation.
+      - contentforge_uploads:/app/uploads
+      # Persist .scratch state (cert budgets, fal request ids, evidence).
+      - contentforge_scratch:/app/.scratch
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+
+  # Cloudflare Tunnel ingress (optional). Enable with:
+  #   docker compose --profile tunnel up -d
+  # Requires TUNNEL_TOKEN in .env (Cloudflare Zero Trust → Networks → Tunnels).
+  # This exposes ONLY the app; Postgres and internal ports stay private.
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: contentforge-tunnel
+    restart: unless-stopped
+    profiles: ["tunnel"]
+    depends_on:
+      app:
+        condition: service_healthy
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:-}
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  contentforge_pg_data:
+    name: contentforge_pg_data
+  contentforge_uploads:
+    name: contentforge_uploads
+  contentforge_scratch:
+    name: contentforge_scratch

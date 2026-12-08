@@ -1,0 +1,146 @@
+{
+  "batch": "batch-337",
+  "frames": [
+    {
+      "frame": "frame_002700.jpg",
+      "timestamp": "22:29.5",
+      "screen_type": "slide",
+      "app_guess": "Playwright",
+      "ui_strings": [
+        "32 / PART 17 \u00b7 ATTACK TESTS",
+        "32 / 35",
+        "I attacked my own app.",
+        "SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED",
+        "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+        "box /workspace/society-os (security-hardening) $ pnpm exec playwright test e2e/attack.spec.ts",
+        "Running 11 tests using 1 worker",
+        "1 e2e/attack.spec.ts:26:5 \u203a IDOR: one member cannot read, cancel or approve another member's jobs, runs, keys or files (7.7s)",
+        "2 e2e/attack.spec.ts:52:5 \u203a brute force: wrong codes lock the email for a day, and sign-in requests are capped per address (1.7s)",
+        "3 e2e/attack.spec.ts:89:5 \u203a CSRF: writes from another site, without an Origin, or marked cross-site are refused; the cookie is strict (1.3s)",
+        "4 e2e/attack.spec.ts:110:5 \u203a XSS: strict CSP on every page, inline script is blocked, and payloads are never run (13.8s)",
+        "5 e2e/attack.spec.ts:165:5 \u203a SSRF: the server never fetches internal, private or non allowlisted addresses (1.4s)",
+        "6 e2e/attack.spec.ts:180:5 \u203a paid steps: the old browser header no longer confirms, and a token works once, for one call, for one member (2.6s)",
+        "7 e2e/attack.spec.ts:216:5 \u203a kill switch: when an admin locks keys, no key is used anywhere until unlocked (2.7s)",
+        "11 passed (39.2s)"
+      ],
+      "prompts_visible": "",
+      "description": "A presentation slide titled 'I attacked my own app.' shows a macOS terminal window listing 11 passing Playwright security attack tests, with an overlay video of a person speaking in the lower left. A section badge reads 'SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED'.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002701.jpg",
+      "timestamp": "22:30.0",
+      "screen_type": "slide",
+      "app_guess": "Playwright",
+      "ui_strings": [
+        "32 / PART 17 \u00b7 ATTACK TESTS",
+        "32 / 35",
+        "I attacked my own app.",
+        "SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED",
+        "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+        "box /workspace/society-os (security-hardening) $ pnpm exec playwright test e2e/attack.spec.ts",
+        "Running 11 tests using 1 worker",
+        "6 e2e/attack.spec.ts:180:5 \u203a paid steps: the old browser header no longer confirms, and a token works once, for one call, for one member (2.6s)",
+        "7 e2e/attack.spec.ts:216:5 \u203a kill switch: when an admin locks keys, no key is used anywhere until unlocked (2.7s)",
+        "8 e2e/attack.spec.ts:235:5 \u203a key leakage: no response, job row, audit row or server log ever holds a saved key (7.5s)",
+        "9 e2e/attack.spec.ts:268:5 \u203a admin escalation: marking yourself admin in the database is not enough without the allowlist (2.8s)",
+        "10 e2e/attack.spec.ts:281:5 \u203a session: sign out ends the session on the server, and a stolen old cookie stops working (1.1s)",
+        "11 e2e/attack.spec.ts:293:5 \u203a security.txt is hidden until a contact is configured, and sign-in pages still carry the headers (150ms)",
+        "11 passed (39.2s)"
+      ],
+      "prompts_visible": "",
+      "description": "The same slide and terminal output as before, with the presenter overlay showing him gesturing with one hand raised. The terminal still shows the 11-test Playwright security suite listing and '11 passed'.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002702.jpg",
+      "timestamp": "22:30.5",
+      "screen_type": "slide",
+      "app_guess": "Playwright",
+      "ui_strings": [
+        "32 / PART 17 \u00b7 ATTACK TESTS",
+        "32 / 35",
+        "I attacked my own app.",
+        "SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED",
+        "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+        "box /workspace/society-os (security-hardening) $ pnpm exec playwright test e2e/attack.spec.ts",
+        "Running 11 tests using 1 worker",
+        "1 e2e/attack.spec.ts:26:5 \u203a IDOR: one member cannot read, cancel or approve another member's jobs, runs, keys or files (7.7s)",
+        "2 e2e/attack.spec.ts:52:5 \u203a brute force: wrong codes lock the email for a day, and sign-in requests are capped per address (1.7s)",
+        "3 e2e/attack.spec.ts:89:5 \u203a CSRF: writes from another site, without an Origin, or marked cross-site are refused; the cookie is strict (1.3s)",
+        "4 e2e/attack.spec.ts:110:5 \u203a XSS: strict CSP on every page, inline script is blocked, and payloads are never run (13.8s)",
+        "5 e2e/attack.spec.ts:165:5 \u203a SSRF: the server never fetches internal, private or non allowlisted addresses (1.4s)",
+        "6 e2e/attack.spec.ts:180:5 \u203a paid steps: the old browser header no longer confirms, and a token works once, for one call, for one member (2.6s)",
+        "11 passed (39.2s)"
+      ],
+      "prompts_visible": "",
+      "description": "The slide remains unchanged with the completed security test list and presenter overlay at the lower left. The presenter's hands are held together in front of his chest.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002708.jpg",
+      "timestamp": "22:33.5",
+      "screen_type": "slide",
+      "app_guess": "Playwright",
+      "ui_strings": [
+        "32 / PART 17 \u00b7 ATTACK TESTS",
+        "32 / 35",
+        "I attacked my own app.",
+        "SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED",
+        "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+        "box /workspace/society-os (security-hardening) $ pnpm exec playwright test e2e/attack.spec.ts",
+        "Running 11 tests using 1 worker",
+        "10 e2e/attack.spec.ts:281:5 \u203a session: sign out ends the session on the server, and a stolen old cookie stops working (1.1s)",
+        "11 e2e/attack.spec.ts:293:5 \u203a security.txt is hidden until a contact is configured, and sign-in pages still carry the headers (150ms)",
+        "11 passed (39.2s)"
+      ],
+      "prompts_visible": "",
+      "description": "Same slide layout with the test output panel visible and a green '11 OF 11 PASSED' badge. The presenter overlay shows him with both hands up, thumbs near his chest, still talking.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002709.jpg",
+      "timestamp": "22:34.0",
+      "screen_type": "slide",
+      "app_guess": "Playwright",
+      "ui_strings": [
+        "32 / PART 17 \u00b7 ATTACK TESTS",
+        "32 / 35",
+        "I attacked my own app.",
+        "SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED",
+        "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+        "box /workspace/society-os (security-hardening) $ pnpm exec playwright test e2e/attack.spec.ts",
+        "Running 11 tests using 1 worker",
+        "8 e2e/attack.spec.ts:235:5 \u203a key leakage: no response, job row, audit row or server log ever holds a saved key (7.5s)",
+        "9 e2e/attack.spec.ts:268:5 \u203a admin escalation: marking yourself admin in the database is not enough without the allowlist (2.8s)",
+        "11 passed (39.2s)"
+      ],
+      "prompts_visible": "",
+      "description": "The slide is unchanged, showing the terminal listing of 11 passed security tests under the headline 'I attacked my own app.'. The presenter overlay shows him with hands raised near his chest.",
+      "confidence": "high"
+    },
+    {
+      "frame": "frame_002711.jpg",
+      "timestamp": "22:35.0",
+      "screen_type": "slide",
+      "app_guess": "Playwright",
+      "ui_strings": [
+        "32 / PART 17 \u00b7 ATTACK TESTS",
+        "32 / 35",
+        "I attacked my own app.",
+        "SECURITY ATTACK SUITE \u00b7 11 OF 11 PASSED",
+        "Attack suite: 11 of 11 stopped (run fresh, Sat 28 Nov 03:53)",
+        "box /workspace/society-os (security-hardening) $ pnpm exec playwright test e2e/attack.spec.ts",
+        "Running 11 tests using 1 worker",
+        "1 e2e/attack.spec.ts:26:5 \u203a IDOR: one member cannot read, cancel or approve another member's jobs, runs, keys or files (7.7s)",
+        "2 e2e/attack.spec.ts:52:5 \u203a brute force: wrong codes lock the email for a day, and sign-in requests are capped per address (1.7s)",
+        "11 passed (39.2s)"
+      ],
+      "prompts_visible": "",
+      "description": "The same presentation slide with the security test terminal output and presenter overlay in the lower left. In this frame the presenter's hands are at his sides, mostly out of frame.",
+      "confidence": "high"
+    }
+  ],
+  "model": "deepseek/deepseek/deepseek-flash",
+  "raw_len": 8524
+}

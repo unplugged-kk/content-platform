@@ -1,0 +1,48 @@
+name: CI — AIOS (services/aios)
+
+on:
+  pull_request:
+    paths:
+      - "services/aios/**"
+      - "schemas/aios-*.json"
+      - ".github/workflows/ci-aios.yml"
+  push:
+    branches: [main]
+    paths:
+      - "services/aios/**"
+      - "schemas/aios-*.json"
+
+permissions:
+  contents: read
+
+jobs:
+  aios-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: aios
+          POSTGRES_PASSWORD: aios
+          POSTGRES_DB: aios_test
+        ports:
+          - 55433:5432
+        options: >-
+          --health-cmd "pg_isready -U aios -d aios_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: services/aios/go.mod
+      - name: Vet, build, and test AIOS against Postgres 17
+        working-directory: services/aios
+        env:
+          AIOS_TEST_DSN: postgres://aios:aios@127.0.0.1:55433/aios_test?sslmode=disable
+        run: |
+          go vet ./...
+          go test -count=1 ./...
+          go build -o bin/aiosd ./cmd/aiosd
