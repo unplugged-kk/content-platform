@@ -93,7 +93,7 @@ func (s *Store) Migrate(ctx context.Context) error {
 		if err != nil {
 			return err
 		}
-		if _, err := tx.Exec(ctx, `select pg_advisory_xact_lock(7461696f73)`); err != nil {
+		if _, err := tx.Exec(ctx, `select pg_advisory_xact_lock(7461696073)`); err != nil {
 			_ = tx.Rollback(ctx)
 			return err
 		}

@@ -64,7 +64,7 @@ git push -u origin migration/consolidation
 | Component | Tree Parity (`git diff`) | Preserved Commits | Native Tests | Build | Verified At |
 |---|---|---|---|---|---|
 | Foundation (`make doctor`) | N/A | N/A | **PASS** (`git 2.54.0`, `git-subtree`, `python3 3.15.2`, `uv 0.11.6`, `node v24.22.1`, `npm 11.19.1`, `go 1.26.10`, `ffmpeg 9.1`, `docker 29.10.0`, `gh 2.105.0`) | N/A | 2026-12-07 (`453aea0`) |
-| `schemas/` + `tests/contracts/` | N/A | N/A | **PASS** (4 ok, 1 skipped pre-CEH; re-run for 5/5) | N/A | 2026-12-07 (`453aea0`) |
+| `schemas/` + `tests/contracts/` | N/A | N/A | **PASS** (**5/5 passed, 0 skipped** in 0.001s, including live `apps/ceh` catalog v2 validation) | N/A | 2026-12-08 (`6e60602`) |
 | `apps/ceh` | **PASS** (`0 diff` vs `ad1e1333`) | **13** reachable from HEAD | **PASS** (`uv run pytest -q`: 104 passed in 7.17s) | **PASS** (`uv sync` built `creative-engineering-hub==0.1.0`) | 2026-12-07 |
 | `services/aios` | **PASS** (`0 diff` vs `13340149`) | **37** reachable from HEAD | **PARTIAL** (`go vet ./...` PASS; Postgres 17 `make dev-db && make test` pending) | **PASS** (`go build -o bin/aiosd ./cmd/aiosd`) | 2026-12-07 |
 | `apps/video-factory` | **PASS** (`0 diff` vs `460c662a`) | **111** reachable from HEAD | **PARTIAL** — Node: **66/66 passed** (5.18s); Pytest (Python 3.12): **1,215 passed, 23 skipped, 3 failed** (host-machine state only — see breakdown below) | N/A (Python/Node runtime) | 2026-12-07 |
